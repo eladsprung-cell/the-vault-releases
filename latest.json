@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
-  "versionCode": 3,
-  "apk": "TheVault-1.1.1.apk",
-  "size": 6469948,
-  "sha256": "52169a059bc3d851a4aee496ac0031dd5d6d4332d1aa5e031664f521d52371f6",
-  "notes": "Any file type (video, audio, PDF, documents), AI assistant, new premium design, automatic in-app updates.",
-  "notesHe": "כל סוג קובץ (וידאו, שמע, PDF, מסמכים), עוזר AI, עיצוב חדש, ועדכונים אוטומטיים מתוך האפליקציה."
+  "version": "1.1.2",
+  "versionCode": 4,
+  "apk": "TheVault-1.1.2.apk",
+  "size": 6470356,
+  "sha256": "12507a39e0cc4a7a3416320a2723677f5f00a62c1f2097db9c61b7a62fe03ef5",
+  "notes": "Clearer AI error messages (explains the App Check setting).",
+  "notesHe": "הודעות שגיאה ברורות יותר ל-AI (כולל הסבר על הגדרת App Check)."
 }
