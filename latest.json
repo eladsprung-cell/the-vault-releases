@@ -1,9 +1,9 @@
 {
-  "version": "1.1.2",
-  "versionCode": 4,
-  "apk": "TheVault-1.1.2.apk",
-  "size": 6470356,
-  "sha256": "12507a39e0cc4a7a3416320a2723677f5f00a62c1f2097db9c61b7a62fe03ef5",
-  "notes": "Clearer AI error messages (explains the App Check setting).",
-  "notesHe": "הודעות שגיאה ברורות יותר ל-AI (כולל הסבר על הגדרת App Check)."
+  "version": "1.2.0",
+  "versionCode": 5,
+  "apk": "TheVault-1.2.0.apk",
+  "size": 6524561,
+  "sha256": "0bc4e3e0580c805190b78283c80c19dc6de4514d1521e494564618e71dee97ff",
+  "notes": "Instant notification when a new version is available.",
+  "notesHe": "התראה מיידית כשיש גרסה חדשה."
 }
