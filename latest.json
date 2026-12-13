@@ -1,9 +1,9 @@
 {
-  "version": "1.2.2",
-  "versionCode": 7,
-  "apk": "TheVault-1.2.2.apk",
-  "size": 6524561,
-  "sha256": "0a1f6f129baf1dcd48bbe79477a76b80ba254e9e368508ed9aa9ff6d01fe7fe8",
-  "notes": "Test of instant update notifications.",
-  "notesHe": "בדיקה של התראות עדכון מיידיות."
+  "version": "1.3.0",
+  "versionCode": 9,
+  "apk": "TheVault-1.3.0.apk",
+  "size": 6542585,
+  "sha256": "4735b48562bfea0b9aadc64a9d85e73dad6bef167f5a490107cdc01734440a50",
+  "notes": "Talk to the AI with your voice. AI now finds your records much better (including Hebrew). Update-notification status in Settings, plus a backup check every few hours.",
+  "notesHe": "אפשר לדבר עם ה-AI בקול. ה-AI מוצא את הרשומות הרבה יותר טוב (גם בעברית). מצב התראות העדכון בהגדרות, ובדיקת גיבוי כל כמה שעות."
 }
