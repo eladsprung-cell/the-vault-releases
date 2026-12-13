@@ -1,0 +1,25 @@
+name: Notify phones about a new version
+
+on:
+  push:
+    branches: [main]
+    paths: [latest.json]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet google-auth==2.40.3 requests==2.32.4
+      - name: Send update push (topic "updates", version number only)
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+        run: python .github/scripts/notify.py
