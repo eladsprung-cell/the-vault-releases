@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "versionCode": 5,
-  "apk": "TheVault-1.2.0.apk",
-  "size": 6524561,
-  "sha256": "0bc4e3e0580c805190b78283c80c19dc6de4514d1521e494564618e71dee97ff",
-  "notes": "Instant notification when a new version is available.",
-  "notesHe": "התראה מיידית כשיש גרסה חדשה."
+  "version": "1.2.1",
+  "versionCode": 6,
+  "apk": "TheVault-1.2.1.apk",
+  "size": 6524565,
+  "sha256": "300a0d52f84789c66c0ef9648fd8603625a0db7ba6f8284f913ea2d69c07bfa4",
+  "notes": "AI fixed: uses Google's current Gemini models.",
+  "notesHe": "תיקון AI: שימוש בדגמי Gemini העדכניים של Google."
 }
