@@ -1,9 +1,9 @@
 {
-  "version": "1.3.1",
-  "versionCode": 10,
-  "apk": "TheVault-1.3.1.apk",
+  "version": "1.3.2",
+  "versionCode": 11,
+  "apk": "TheVault-1.3.2.apk",
   "size": 6543017,
-  "sha256": "29f898b89212d3fe8c66eb9621cface37ba8397d44541d8360bb4747942646b5",
-  "notes": "AI chat sends right away when you tap Send. Fixed the Google sign-in pop-up that kept appearing.",
-  "notesHe": "צ׳אט ה-AI שולח מיד בהקשה על שליחה. תוקן חלון ההתחברות של Google שקפץ שוב ושוב."
+  "sha256": "e207cc4d5cfc3a88e400aa6f03845119704ddb50b525af32d18529ab94c4bfa7",
+  "notes": "All AI buttons now work right away, with no extra confirmation.",
+  "notesHe": "כל כפתורי ה-AI פועלים מיד, בלי אישור נוסף."
 }
