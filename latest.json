@@ -1,9 +1,9 @@
 {
-  "version": "2.5.0",
-  "versionCode": 18,
-  "apk": "TheVault-2.5.0.apk",
-  "size": 22814100,
-  "sha256": "e0bc1a8ac2824e8eea513695bae3ff02fe9d4133b46ac1e093493f6765fb3188",
-  "notes": "Important dates (birthdays, anniversaries, memorial days) by the regular or Hebrew calendar with age and reminders, gift ideas per person, \"What do I need?\" checklists that check your documents, and optional calendar sync (Google Calendar or phone calendar, generic titles by default).",
-  "notesHe": "תאריכים חשובים (ימי הולדת, ימי נישואין, ימי אזכרה) לפי הלוח הרגיל או העברי עם גיל ותזכורות, רעיונות למתנות לכל אדם, רשימות \"מה אני צריך?\" שבודקות את המסמכים שלך, וסנכרון אופציונלי ליומן (Google או יומן הטלפון, כותרות כלליות כברירת מחדל)."
+  "version": "2.6.0",
+  "versionCode": 19,
+  "apk": "TheVault-2.6.0.apk",
+  "size": 22886709,
+  "sha256": "3ebfc2db72f3d8c981698a52e56ae05d4503a5dcddcb4ea602771caa30dc623c",
+  "notes": "Password manager: save logins, a strong password generator (also with readable words), and warnings for weak, reused or old passwords. The Vault can now fill and save passwords in other apps and browsers (turn it on in Settings → Autofill passwords).",
+  "notesHe": "מנהל סיסמאות: שמירת התחברויות, מחולל סיסמאות חזקות (גם במילים קריאות), והתראות על סיסמאות חלשות, חוזרות או ישנות. The Vault יכול עכשיו למלא ולשמור סיסמאות באפליקציות ובדפדפנים אחרים (מפעילים בהגדרות ← מילוי סיסמאות אוטומטי)."
 }
