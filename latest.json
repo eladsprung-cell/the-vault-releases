@@ -1,9 +1,9 @@
 {
-  "version": "2.6.0",
-  "versionCode": 19,
-  "apk": "TheVault-2.6.0.apk",
-  "size": 22886709,
-  "sha256": "3ebfc2db72f3d8c981698a52e56ae05d4503a5dcddcb4ea602771caa30dc623c",
-  "notes": "Password manager: save logins, a strong password generator (also with readable words), and warnings for weak, reused or old passwords. The Vault can now fill and save passwords in other apps and browsers (turn it on in Settings → Autofill passwords).",
-  "notesHe": "מנהל סיסמאות: שמירת התחברויות, מחולל סיסמאות חזקות (גם במילים קריאות), והתראות על סיסמאות חלשות, חוזרות או ישנות. The Vault יכול עכשיו למלא ולשמור סיסמאות באפליקציות ובדפדפנים אחרים (מפעילים בהגדרות ← מילוי סיסמאות אוטומטי)."
+  "version": "3.0.0",
+  "versionCode": 20,
+  "apk": "TheVault-3.0.0.apk",
+  "size": 22886705,
+  "sha256": "bfa38ce58552a675b01a76db0d33ae46855bafc9c16d2dc85c74f77ea67eac9e",
+  "notes": "The Vault 3.0: everything from the last updates in one final release. Security check-up, panic lock, health log, money tools, bank import, important dates, checklists, calendar sync, and a password manager with autofill.",
+  "notesHe": "The Vault 3.0: כל העדכונים האחרונים בגרסה סופית אחת. בדיקת אבטחה, נעילת חירום, יומן בריאות, כלי כספים, ייבוא מהבנק, תאריכים חשובים, רשימות, סנכרון ליומן, ומנהל סיסמאות עם מילוי אוטומטי."
 }
