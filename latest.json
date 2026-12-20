@@ -1,9 +1,9 @@
 {
-  "version": "2.1.0",
-  "versionCode": 14,
-  "apk": "TheVault-2.1.0.apk",
-  "size": 22193439,
-  "sha256": "32e1d9ada4db1cd5c4bfc99130757ffb2a09af0367ba45117f5c9e81f3c8ba25",
-  "notes": "Panic lock (shake or button), security check-up with a score, accent colors and app icons, statistics, currency conversion, Hebrew dates. Break-in flash is now a split second. Auto-lock now also locks after a quick app switch.",
-  "notesHe": "נעילת חירום (ניעור או כפתור), בדיקת אבטחה עם ציון, צבעי הדגשה וסמלי אפליקציה, סטטיסטיקה, המרת מטבעות, תאריכים עבריים. הבזק צילום הפריצה עכשיו בן רגע. הנעילה האוטומטית ננעלת גם אחרי מעבר קצר בין אפליקציות."
+  "version": "2.2.0",
+  "versionCode": 15,
+  "apk": "TheVault-2.2.0.apk",
+  "size": 22249279,
+  "sha256": "8ecf84a0c2ae52e9978ad00ea0597153acec4b68db1c04e840f8f43a75608efb",
+  "notes": "Checklists inside notes, voice notes, rename files, suggested details after scanning a card or receipt, duplicate finder. Files in Google Drive are now padded to standard sizes (old files are re-saved once in the background).",
+  "notesHe": "רשימות סימון בתוך הערות, הקלטות קוליות, שינוי שם לקבצים, הצעת פרטים אחרי סריקת כרטיס או קבלה, איתור כפילויות. הקבצים ב-Google Drive מרופדים עכשיו לגדלים קבועים (קבצים ישנים נשמרים מחדש פעם אחת ברקע)."
 }
