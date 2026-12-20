@@ -1,9 +1,9 @@
 {
-  "version": "2.3.0",
-  "versionCode": 16,
-  "apk": "TheVault-2.3.0.apk",
-  "size": 22564540,
-  "sha256": "f8bec3d3586fa8ca9f734dbd0c6f2ca6158326fdef07706fec1e3907c9e4364d",
-  "notes": "Health log with charts (blood pressure, pulse, weight, sugar, temperature, symptoms, custom), measure reminders, vaccination record with booster reminders, doctor visit prep (full screen or PDF), optional Health Connect import (Samsung Health, watches), and smart suggestions when sharing medical documents.",
-  "notesHe": "יומן בריאות עם גרפים (לחץ דם, דופק, משקל, סוכר, חום, תסמינים ומדדים משלך), תזכורות למדידה, פנקס חיסונים עם תזכורות למנה הבאה, הכנה לביקור רופא (מסך מלא או PDF), ייבוא אופציונלי מ-Health Connect (Samsung Health, שעונים), והצעות חכמות בשיתוף מסמכים רפואיים."
+  "version": "2.4.0",
+  "versionCode": 17,
+  "apk": "TheVault-2.4.0.apk",
+  "size": 22748884,
+  "sha256": "6593444b5be06ba35f3212711c0507640b4fbd3bdf8fd6c2ff1b8b54704afd5e",
+  "notes": "Money: payment calendar for bills and loans (paid / overdue), money owed tracker, receipt archive with return deadlines, transactions imported from bank and card files (CSV / Excel), optional reading of bank notifications and SMS into a review inbox, and subscription suggestions from repeating charges.",
+  "notesHe": "כסף: יומן תשלומים לחשבונות והלוואות (שולם / באיחור), מעקב חובות, ארכיון קבלות עם מועדי החזרה, ייבוא תנועות מקבצי בנק ואשראי (CSV / Excel), קריאה אופציונלית של התראות בנק ו-SMS לתיבת אישור, והצעות למנויים מחיובים חוזרים."
 }
