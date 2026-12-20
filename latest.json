@@ -1,9 +1,9 @@
 {
-  "version": "2.4.0",
-  "versionCode": 17,
-  "apk": "TheVault-2.4.0.apk",
-  "size": 22748884,
-  "sha256": "6593444b5be06ba35f3212711c0507640b4fbd3bdf8fd6c2ff1b8b54704afd5e",
-  "notes": "Money: payment calendar for bills and loans (paid / overdue), money owed tracker, receipt archive with return deadlines, transactions imported from bank and card files (CSV / Excel), optional reading of bank notifications and SMS into a review inbox, and subscription suggestions from repeating charges.",
-  "notesHe": "כסף: יומן תשלומים לחשבונות והלוואות (שולם / באיחור), מעקב חובות, ארכיון קבלות עם מועדי החזרה, ייבוא תנועות מקבצי בנק ואשראי (CSV / Excel), קריאה אופציונלית של התראות בנק ו-SMS לתיבת אישור, והצעות למנויים מחיובים חוזרים."
+  "version": "2.5.0",
+  "versionCode": 18,
+  "apk": "TheVault-2.5.0.apk",
+  "size": 22814100,
+  "sha256": "e0bc1a8ac2824e8eea513695bae3ff02fe9d4133b46ac1e093493f6765fb3188",
+  "notes": "Important dates (birthdays, anniversaries, memorial days) by the regular or Hebrew calendar with age and reminders, gift ideas per person, \"What do I need?\" checklists that check your documents, and optional calendar sync (Google Calendar or phone calendar, generic titles by default).",
+  "notesHe": "תאריכים חשובים (ימי הולדת, ימי נישואין, ימי אזכרה) לפי הלוח הרגיל או העברי עם גיל ותזכורות, רעיונות למתנות לכל אדם, רשימות \"מה אני צריך?\" שבודקות את המסמכים שלך, וסנכרון אופציונלי ליומן (Google או יומן הטלפון, כותרות כלליות כברירת מחדל)."
 }
