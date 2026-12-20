@@ -1,9 +1,9 @@
 {
-  "version": "2.0.1",
-  "versionCode": 13,
-  "apk": "TheVault-2.0.1.apk",
-  "size": 22176386,
-  "sha256": "46e15332d450828a247f1785d283ae208ea9ec986aff1a8fb9daec801aeb6975",
-  "notes": "Break-in photos now work in the dark: the screen lights up the face, night mode is used where the phone supports it, and dark photos are brightened.",
-  "notesHe": "תמונות פריצה עובדות עכשיו גם בחושך: המסך מאיר את הפנים, מצב לילה מופעל כשהטלפון תומך בו, ותמונות כהות מובהרות."
+  "version": "2.1.0",
+  "versionCode": 14,
+  "apk": "TheVault-2.1.0.apk",
+  "size": 22193439,
+  "sha256": "32e1d9ada4db1cd5c4bfc99130757ffb2a09af0367ba45117f5c9e81f3c8ba25",
+  "notes": "Panic lock (shake or button), security check-up with a score, accent colors and app icons, statistics, currency conversion, Hebrew dates. Break-in flash is now a split second. Auto-lock now also locks after a quick app switch.",
+  "notesHe": "נעילת חירום (ניעור או כפתור), בדיקת אבטחה עם ציון, צבעי הדגשה וסמלי אפליקציה, סטטיסטיקה, המרת מטבעות, תאריכים עבריים. הבזק צילום הפריצה עכשיו בן רגע. הנעילה האוטומטית ננעלת גם אחרי מעבר קצר בין אפליקציות."
 }
