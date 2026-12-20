@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0",
-  "versionCode": 12,
-  "apk": "TheVault-2.0.0.apk",
+  "version": "2.0.1",
+  "versionCode": 13,
+  "apk": "TheVault-2.0.1.apk",
   "size": 22176386,
-  "sha256": "ec1a1ca511d8623e29e2fdc773b8918fade1697488bd8422ad0a75e279b49b37",
-  "notes": "Big update: profiles for family and friends, templates, linked items, expiry tracking, medications, subscriptions, warranties, calendar, medical history with PDF export, emergency info, document scanner with Hebrew/English text recognition, activity log, Share to The Vault, a decoy vault for wrong PINs and break-in photos.",
-  "notesHe": "עדכון גדול: פרופילים לבני משפחה וחברים, תבניות, קישור פריטים, מעקב תוקף, תרופות, מנויים, אחריות, לוח שנה, היסטוריה רפואית עם ייצוא ל-PDF, מידע לשעת חירום, סורק מסמכים עם זיהוי טקסט בעברית ובאנגלית, יומן פעילות, שיתוף לכספת, כספת מזויפת לקוד שגוי ותמונות פריצה."
+  "sha256": "46e15332d450828a247f1785d283ae208ea9ec986aff1a8fb9daec801aeb6975",
+  "notes": "Break-in photos now work in the dark: the screen lights up the face, night mode is used where the phone supports it, and dark photos are brightened.",
+  "notesHe": "תמונות פריצה עובדות עכשיו גם בחושך: המסך מאיר את הפנים, מצב לילה מופעל כשהטלפון תומך בו, ותמונות כהות מובהרות."
 }
