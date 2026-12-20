@@ -1,9 +1,9 @@
 {
-  "version": "2.2.0",
-  "versionCode": 15,
-  "apk": "TheVault-2.2.0.apk",
-  "size": 22249279,
-  "sha256": "8ecf84a0c2ae52e9978ad00ea0597153acec4b68db1c04e840f8f43a75608efb",
-  "notes": "Checklists inside notes, voice notes, rename files, suggested details after scanning a card or receipt, duplicate finder. Files in Google Drive are now padded to standard sizes (old files are re-saved once in the background).",
-  "notesHe": "רשימות סימון בתוך הערות, הקלטות קוליות, שינוי שם לקבצים, הצעת פרטים אחרי סריקת כרטיס או קבלה, איתור כפילויות. הקבצים ב-Google Drive מרופדים עכשיו לגדלים קבועים (קבצים ישנים נשמרים מחדש פעם אחת ברקע)."
+  "version": "2.3.0",
+  "versionCode": 16,
+  "apk": "TheVault-2.3.0.apk",
+  "size": 22564540,
+  "sha256": "f8bec3d3586fa8ca9f734dbd0c6f2ca6158326fdef07706fec1e3907c9e4364d",
+  "notes": "Health log with charts (blood pressure, pulse, weight, sugar, temperature, symptoms, custom), measure reminders, vaccination record with booster reminders, doctor visit prep (full screen or PDF), optional Health Connect import (Samsung Health, watches), and smart suggestions when sharing medical documents.",
+  "notesHe": "יומן בריאות עם גרפים (לחץ דם, דופק, משקל, סוכר, חום, תסמינים ומדדים משלך), תזכורות למדידה, פנקס חיסונים עם תזכורות למנה הבאה, הכנה לביקור רופא (מסך מלא או PDF), ייבוא אופציונלי מ-Health Connect (Samsung Health, שעונים), והצעות חכמות בשיתוף מסמכים רפואיים."
 }
