@@ -1,9 +1,9 @@
 {
-  "version": "3.0.1",
-  "versionCode": 21,
-  "apk": "TheVault-3.0.1.apk",
-  "size": 22886901,
-  "sha256": "a3de6cbc9e3fdb3d1cdf710f7815077f519f42708e7f384908145f89cbc6c816",
-  "notes": "Shake to lock now reacts to a quick flick of the wrist. New level: Settings → Shake sensitivity → Very gentle.",
-  "notesHe": "נעילה בניעור מגיבה עכשיו לתנועה מהירה של היד. רמה חדשה: הגדרות ← רגישות לניעור ← עדין מאוד."
+  "version": "3.1.0",
+  "versionCode": 22,
+  "apk": "TheVault-3.1.0.apk",
+  "size": 22969217,
+  "sha256": "d98a167a4baf9afd408705dd800cba8c57a9080359da20f213be4aae89a187e8",
+  "notes": "Organizing: recycle bin (30 days), version history for every item, select several items at once, a \"To sort\" inbox for shared files, auto-sort rules, and smart folders you can pin to Home.",
+  "notesHe": "ארגון: סל מחזור (30 יום), היסטוריית גרסאות לכל פריט, בחירה של כמה פריטים יחד, תיבת \"למיון\" לקבצים משותפים, כללי מיון אוטומטי, ותיקיות חכמות שאפשר להצמיד למסך הבית."
 }
