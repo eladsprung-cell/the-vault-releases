@@ -1,9 +1,9 @@
 {
-  "version": "3.0.0",
-  "versionCode": 20,
-  "apk": "TheVault-3.0.0.apk",
-  "size": 22886705,
-  "sha256": "bfa38ce58552a675b01a76db0d33ae46855bafc9c16d2dc85c74f77ea67eac9e",
-  "notes": "The Vault 3.0: everything from the last updates in one final release. Security check-up, panic lock, health log, money tools, bank import, important dates, checklists, calendar sync, and a password manager with autofill.",
-  "notesHe": "The Vault 3.0: כל העדכונים האחרונים בגרסה סופית אחת. בדיקת אבטחה, נעילת חירום, יומן בריאות, כלי כספים, ייבוא מהבנק, תאריכים חשובים, רשימות, סנכרון ליומן, ומנהל סיסמאות עם מילוי אוטומטי."
+  "version": "3.0.1",
+  "versionCode": 21,
+  "apk": "TheVault-3.0.1.apk",
+  "size": 22886901,
+  "sha256": "a3de6cbc9e3fdb3d1cdf710f7815077f519f42708e7f384908145f89cbc6c816",
+  "notes": "Shake to lock now reacts to a quick flick of the wrist. New level: Settings → Shake sensitivity → Very gentle.",
+  "notesHe": "נעילה בניעור מגיבה עכשיו לתנועה מהירה של היד. רמה חדשה: הגדרות ← רגישות לניעור ← עדין מאוד."
 }
