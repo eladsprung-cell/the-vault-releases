@@ -1,9 +1,9 @@
 {
- "version": "4.3.0",
- "versionCode": 31,
- "apk": "TheVault-4.3.0.apk",
- "size": 25668258,
- "sha256": "065326107ae69a7f670e3bb1a046939713db711105552719b4b53a65135407c5",
- "notes": "New: home-screen widget, scanning a passport/ID/license fills in its details, leaked-password check, bills shared from email go to Payments.",
- "notesHe": "חדש: וידג׳ט למסך הבית, סריקת דרכון/ת״ז/רישיון ממלאת את הפרטים, בדיקת סיסמאות שדלפו, חשבונות שמשתפים ממייל נכנסים לתשלומים."
+ "version": "4.4.0",
+ "versionCode": 32,
+ "apk": "TheVault-4.4.0.apk",
+ "size": 25728242,
+ "sha256": "3aeee2935e201fdb0ae7862a5900f967aec6dea85adf0bc2c313bec42fde63f5",
+ "notes": "Family sharing and emergency access: share chosen items with family, or pick an emergency contact who can get in if you don't open The Vault for the waiting time.",
+ "notesHe": "שיתוף משפחתי וגישת חירום: שתפו פריטים נבחרים עם המשפחה, או בחרו איש קשר לחירום שיקבל גישה אם לא תפתחו את The Vault במשך זמן ההמתנה."
 }
