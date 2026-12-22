@@ -1,9 +1,9 @@
 {
- "version": "4.2.0",
- "versionCode": 30,
- "apk": "TheVault-4.2.0.apk",
- "size": 25644374,
- "sha256": "bf35242fa1e23ea5498eb9db3fd76e16b3924db052ae5c74e6ce1f1b1998282f",
- "notes": "New: backup file (Settings), printable emergency wallet card, AI reads answers aloud, Taken/Skipped/Snooze buttons that work from your watch.",
- "notesHe": "חדש: קובץ גיבוי (בהגדרות), כרטיס חירום להדפסה לארנק, הקראת תשובות ה-AI, כפתורי נלקחה/דולגה/נודניק שעובדים גם מהשעון."
+ "version": "4.3.0",
+ "versionCode": 31,
+ "apk": "TheVault-4.3.0.apk",
+ "size": 25668258,
+ "sha256": "065326107ae69a7f670e3bb1a046939713db711105552719b4b53a65135407c5",
+ "notes": "New: home-screen widget, scanning a passport/ID/license fills in its details, leaked-password check, bills shared from email go to Payments.",
+ "notesHe": "חדש: וידג׳ט למסך הבית, סריקת דרכון/ת״ז/רישיון ממלאת את הפרטים, בדיקת סיסמאות שדלפו, חשבונות שמשתפים ממייל נכנסים לתשלומים."
 }
