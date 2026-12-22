@@ -1,9 +1,9 @@
 {
-  "version": "3.5.0",
-  "versionCode": 26,
-  "apk": "TheVault-3.5.0.apk",
-  "size": 25517818,
-  "sha256": "b4554737867f7afd696394f53d8b8b9e23ec33d405d8d5d8fd4df79963b5f610",
-  "notes": "New life sections: Car (fuel, service, renewals, where I parked), Home (lease, meter readings, bills, appliances), Pets, Work (payslips with salary chart, Form 106, vacation and sick days), Pension & savings, Tax refund checklist and Reserve duty log.",
-  "notesHe": "אזורים חדשים: רכב (דלק, טיפולים, חידושים, איפה חניתי), בית (שכירות, קריאות מונים, חשבונות, מכשירים), חיות מחמד, עבודה (תלושים עם גרף שכר, טופס 106, ימי חופשה ומחלה), פנסיה וחסכונות, רשימת החזר מס ויומן מילואים."
+  "version": "3.6.0",
+  "versionCode": 27,
+  "apk": "TheVault-3.6.0.apk",
+  "size": 25595662,
+  "sha256": "ebe7a68d05b71f114251c809c1581f4a3bbb1bcd8d0ba55f783fa7a096e44966",
+  "notes": "Money insights: charges are sorted into spending categories, monthly budgets with progress bars and alerts, spending charts by category, store, month and card, savings goals with a forecast date, and a Year in review you can save as a PDF.",
+  "notesHe": "תובנות כספיות: החיובים ממוינים לקטגוריות הוצאה, תקציב חודשי עם פסי התקדמות והתראות, גרפי הוצאות לפי קטגוריה, בית עסק, חודש וכרטיס, יעדי חיסכון עם תאריך צפוי, וסיכום שנה שאפשר לשמור כ-PDF."
 }
