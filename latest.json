@@ -1,9 +1,9 @@
 {
-  "version": "3.1.0",
-  "versionCode": 22,
-  "apk": "TheVault-3.1.0.apk",
-  "size": 22969217,
-  "sha256": "d98a167a4baf9afd408705dd800cba8c57a9080359da20f213be4aae89a187e8",
-  "notes": "Organizing: recycle bin (30 days), version history for every item, select several items at once, a \"To sort\" inbox for shared files, auto-sort rules, and smart folders you can pin to Home.",
-  "notesHe": "ארגון: סל מחזור (30 יום), היסטוריית גרסאות לכל פריט, בחירה של כמה פריטים יחד, תיבת \"למיון\" לקבצים משותפים, כללי מיון אוטומטי, ותיקיות חכמות שאפשר להצמיד למסך הבית."
+  "version": "3.2.0",
+  "versionCode": 23,
+  "apk": "TheVault-3.2.0.apk",
+  "size": 23014185,
+  "sha256": "5c959368aa9524acd0101af558d0593d55e18a4e06a6d8a7acdf705688094ccb",
+  "notes": "Security extras: trusted devices list with lock, wipe and kick-out from another device; alert when a new device signs in; travel mode that removes chosen categories and people from the phone until you turn it off with your master password.",
+  "notesHe": "תוספות אבטחה: רשימת מכשירים מהימנים עם נעילה, מחיקה והוצאה ממכשיר אחר; התראה כשמכשיר חדש מתחבר; מצב נסיעה שמסיר מהטלפון קטגוריות ואנשים שבחרת עד שמכבים אותו עם סיסמת המאסטר."
 }
