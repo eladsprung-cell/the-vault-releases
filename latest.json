@@ -1,9 +1,9 @@
 {
-  "version": "3.3.0",
-  "versionCode": 24,
-  "apk": "TheVault-3.3.0.apk",
-  "size": 25269507,
-  "sha256": "0b2d7269ef76591cf3625fdb373de8cae35dd93780d3ad9e5ca25dd8e1d18212",
-  "notes": "Document tools: hide parts of photos and PDFs (black box, pixelate, blur), sign with your saved signature, fill PDF forms or type on any PDF, draw and highlight (as a copy or an editable layer), page tools (reorder, rotate, delete, split, join, make smaller, photos to PDF) and file history.",
-  "notesHe": "כלי מסמכים: הסתרת חלקים בתמונות ובקובצי PDF (מלבן שחור, פיקסלים, טשטוש), חתימה עם החתימה השמורה שלך, מילוי טפסי PDF או כתיבה על כל PDF, ציור והדגשה (כעותק או כשכבה שאפשר לערוך), כלי עמודים (סידור, סיבוב, מחיקה, פיצול, איחוד, הקטנה, תמונות ל-PDF) והיסטוריית קבצים."
+  "version": "3.4.0",
+  "versionCode": 25,
+  "apk": "TheVault-3.4.0.apk",
+  "size": 25394598,
+  "sha256": "b442308290fc38d80b3751ab5e250f5bfa63b853bd3b2cef7bec4239ae4e926b",
+  "notes": "Wallet: keep your club and loyalty cards and show the barcode at the checkout. Contacts book for doctors, lawyers and everyone important, with call, message and WhatsApp buttons. New 'Scan to Vault' button in the phone's pull-down quick settings.",
+  "notesHe": "ארנק: שמרו את כרטיסי המועדון והציגו את הברקוד בקופה. ספר אנשי קשר לרופאים, עורכי דין וכל מי שחשוב, עם כפתורי חיוג, הודעה ווואטסאפ. כפתור חדש 'סריקה לכספת' בהגדרות המהירות של הטלפון (מושכים את המסך למטה)."
 }
