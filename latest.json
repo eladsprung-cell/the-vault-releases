@@ -1,9 +1,9 @@
 {
- "version": "4.1.0",
- "versionCode": 29,
- "apk": "TheVault-4.1.0.apk",
- "size": 25620314,
- "sha256": "be31d913424015d7e084f5004b0325913ea14f37cf4e62c044e34dbd490a454c",
- "notes": "Bug fixes and polish: charts now show the full time range, safer sync for big items, reminder fixes, better icons, smoother animations.",
- "notesHe": "תיקוני באגים ושיפורים: הגרפים מציגים את כל התקופה, סנכרון בטוח יותר לפריטים גדולים, תיקוני תזכורות, אייקונים טובים יותר ואנימציות חלקות יותר."
+ "version": "4.2.0",
+ "versionCode": 30,
+ "apk": "TheVault-4.2.0.apk",
+ "size": 25644374,
+ "sha256": "bf35242fa1e23ea5498eb9db3fd76e16b3924db052ae5c74e6ce1f1b1998282f",
+ "notes": "New: backup file (Settings), printable emergency wallet card, AI reads answers aloud, Taken/Skipped/Snooze buttons that work from your watch.",
+ "notesHe": "חדש: קובץ גיבוי (בהגדרות), כרטיס חירום להדפסה לארנק, הקראת תשובות ה-AI, כפתורי נלקחה/דולגה/נודניק שעובדים גם מהשעון."
 }
