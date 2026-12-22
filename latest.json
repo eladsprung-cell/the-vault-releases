@@ -1,9 +1,9 @@
 {
-  "version": "3.4.0",
-  "versionCode": 25,
-  "apk": "TheVault-3.4.0.apk",
-  "size": 25394598,
-  "sha256": "b442308290fc38d80b3751ab5e250f5bfa63b853bd3b2cef7bec4239ae4e926b",
-  "notes": "Wallet: keep your club and loyalty cards and show the barcode at the checkout. Contacts book for doctors, lawyers and everyone important, with call, message and WhatsApp buttons. New 'Scan to Vault' button in the phone's pull-down quick settings.",
-  "notesHe": "ארנק: שמרו את כרטיסי המועדון והציגו את הברקוד בקופה. ספר אנשי קשר לרופאים, עורכי דין וכל מי שחשוב, עם כפתורי חיוג, הודעה ווואטסאפ. כפתור חדש 'סריקה לכספת' בהגדרות המהירות של הטלפון (מושכים את המסך למטה)."
+  "version": "3.5.0",
+  "versionCode": 26,
+  "apk": "TheVault-3.5.0.apk",
+  "size": 25517818,
+  "sha256": "b4554737867f7afd696394f53d8b8b9e23ec33d405d8d5d8fd4df79963b5f610",
+  "notes": "New life sections: Car (fuel, service, renewals, where I parked), Home (lease, meter readings, bills, appliances), Pets, Work (payslips with salary chart, Form 106, vacation and sick days), Pension & savings, Tax refund checklist and Reserve duty log.",
+  "notesHe": "אזורים חדשים: רכב (דלק, טיפולים, חידושים, איפה חניתי), בית (שכירות, קריאות מונים, חשבונות, מכשירים), חיות מחמד, עבודה (תלושים עם גרף שכר, טופס 106, ימי חופשה ומחלה), פנסיה וחסכונות, רשימת החזר מס ויומן מילואים."
 }
