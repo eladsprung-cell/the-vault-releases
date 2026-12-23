@@ -1,9 +1,9 @@
 {
- "version": "4.4.0",
- "versionCode": 32,
- "apk": "TheVault-4.4.0.apk",
- "size": 25728242,
- "sha256": "3aeee2935e201fdb0ae7862a5900f967aec6dea85adf0bc2c313bec42fde63f5",
- "notes": "Family sharing and emergency access: share chosen items with family, or pick an emergency contact who can get in if you don't open The Vault for the waiting time.",
- "notesHe": "שיתוף משפחתי וגישת חירום: שתפו פריטים נבחרים עם המשפחה, או בחרו איש קשר לחירום שיקבל גישה אם לא תפתחו את The Vault במשך זמן ההמתנה."
+ "version": "4.5.0",
+ "versionCode": 33,
+ "apk": "TheVault-4.5.0.apk",
+ "size": 25821162,
+ "sha256": "02750cb77d56d8d1b8e3deb35d983382f87c6b53783e7a00577a9a86a771a733",
+ "notes": "New App guide (Settings → App guide): a step-by-step tour of every feature that takes you right to where you turn it on.",
+ "notesHe": "חדש: מדריך לאפליקציה (הגדרות ← מדריך לאפליקציה): סיור שלב אחרי שלב בכל התכונות, שלוקח אתכם בדיוק למקום שבו מפעילים אותן."
 }
