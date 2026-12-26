@@ -1,9 +1,9 @@
 {
- "version": "4.6.0",
- "versionCode": 35,
- "apk": "TheVault-4.6.0.apk",
- "size": 56010537,
- "sha256": "04d80d0c04d34d1a70ec977d20e445d04bc3d09fdbdf1da9984a823826fed07a",
- "notes": "New: import/export passwords, extra lock on chosen items, automatic backup, app-icon shortcuts, emergency QR code, letters for loved ones, translate scanned documents, and a timeline with On this day.",
- "notesHe": "חדש: ייבוא וייצוא סיסמאות, נעילה נוספת לפריטים נבחרים, גיבוי אוטומטי, קיצורי דרך בסמל האפליקציה, קוד QR לחירום, מכתבים ליקיריכם, תרגום מסמכים סרוקים וציר זמן עם 'ביום הזה'."
+  "version": "4.7.0",
+  "versionCode": 36,
+  "apk": "TheVault-4.7.0.apk",
+  "size": 56165452,
+  "sha256": "61de6f244aceb546660b8615d12c792ccb0e40f9f5a1e0fd6fae4d18202be95b",
+  "notes": "Renewal checklists for expiring documents · Monthly health report (PDF) · Bulk import from Google Keep, many photos or a folder · Galaxy Watch tiles (separate watch app) · Letters can hold photos, voice and files · Translate notes · Travel mode can hide what others shared with you · Extra lock now also covers autofill and search · Automatic backups include files kept only in Google Drive · Fixes and polish",
+  "notesHe": "רשימות לחידוש מסמכים שפג תוקפם · דוח בריאות חודשי (PDF) · ייבוא מרוכז מ-Google Keep, הרבה תמונות או תיקייה · אריחים בשעון Galaxy (אפליקציית שעון נפרדת) · מכתבים יכולים לכלול תמונות, קול וקבצים · תרגום הערות · מצב נסיעה יכול להסתיר את מה שאחרים שיתפו איתך · נעילה נוספת חלה גם על מילוי אוטומטי וחיפוש · גיבויים אוטומטיים כוללים קבצים שנמצאים רק ב-Google Drive · תיקונים ושיפורים"
 }
