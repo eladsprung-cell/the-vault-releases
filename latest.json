@@ -1,9 +1,9 @@
 {
- "version": "4.5.1",
- "versionCode": 34,
- "apk": "TheVault-4.5.1.apk",
- "size": 25821426,
- "sha256": "971fd42a684212582f96275d174aad97e109e0317610363643a4fb83183ada28",
- "notes": "Bug fixes: backup restore on older Android versions, sharing while travel mode is on, emergency access timing, and more.",
- "notesHe": "תיקוני באגים: שחזור גיבוי בגרסאות אנדרואיד ישנות, שיתוף כשמצב נסיעה פעיל, תזמון גישת חירום ועוד."
+ "version": "4.6.0",
+ "versionCode": 35,
+ "apk": "TheVault-4.6.0.apk",
+ "size": 56010537,
+ "sha256": "04d80d0c04d34d1a70ec977d20e445d04bc3d09fdbdf1da9984a823826fed07a",
+ "notes": "New: import/export passwords, extra lock on chosen items, automatic backup, app-icon shortcuts, emergency QR code, letters for loved ones, translate scanned documents, and a timeline with On this day.",
+ "notesHe": "חדש: ייבוא וייצוא סיסמאות, נעילה נוספת לפריטים נבחרים, גיבוי אוטומטי, קיצורי דרך בסמל האפליקציה, קוד QR לחירום, מכתבים ליקיריכם, תרגום מסמכים סרוקים וציר זמן עם 'ביום הזה'."
 }
