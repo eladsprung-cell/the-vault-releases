@@ -1,9 +1,9 @@
 {
- "version": "4.5.0",
- "versionCode": 33,
- "apk": "TheVault-4.5.0.apk",
- "size": 25821162,
- "sha256": "02750cb77d56d8d1b8e3deb35d983382f87c6b53783e7a00577a9a86a771a733",
- "notes": "New App guide (Settings → App guide): a step-by-step tour of every feature that takes you right to where you turn it on.",
- "notesHe": "חדש: מדריך לאפליקציה (הגדרות ← מדריך לאפליקציה): סיור שלב אחרי שלב בכל התכונות, שלוקח אתכם בדיוק למקום שבו מפעילים אותן."
+ "version": "4.5.1",
+ "versionCode": 34,
+ "apk": "TheVault-4.5.1.apk",
+ "size": 25821426,
+ "sha256": "971fd42a684212582f96275d174aad97e109e0317610363643a4fb83183ada28",
+ "notes": "Bug fixes: backup restore on older Android versions, sharing while travel mode is on, emergency access timing, and more.",
+ "notesHe": "תיקוני באגים: שחזור גיבוי בגרסאות אנדרואיד ישנות, שיתוף כשמצב נסיעה פעיל, תזמון גישת חירום ועוד."
 }
