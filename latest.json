@@ -1,9 +1,9 @@
 {
-  "version": "4.25.0",
-  "versionCode": 57,
-  "apk": "TheVault-4.25.0.apk",
-  "size": 56580006,
-  "sha256": "043c18f59fd70ee59e049072c1bd08910c56c19806a12c59b2ed8e6699500c09",
-  "notes": "Search results now show a short excerpt with your words highlighted, so you see where each match is. Tap a tag on an item to see everything with that tag.",
-  "notesHe": "תוצאות החיפוש מציגות עכשיו קטע קצר עם המילים שחיפשתם מודגשות, כך שרואים איפה כל התאמה. הקשה על תגית בפריט מציגה את כל הפריטים עם התגית הזו."
+  "version": "4.26.0",
+  "versionCode": 58,
+  "apk": "TheVault-4.26.0.apk",
+  "size": 56580570,
+  "sha256": "449693c45a8c32a62f41005372131e6e0d39dd91a6af2279abc132bd6ca894c1",
+  "notes": "Search remembers your recent searches (encrypted on your phone only). New 'Copy as text' in an item's menu copies its visible details, without hidden fields.",
+  "notesHe": "החיפוש זוכר את החיפושים האחרונים שלכם (מוצפנים בטלפון בלבד). חדש בתפריט הפריט: 'העתקה כטקסט' מעתיקה את הפרטים הגלויים, בלי שדות מוסתרים."
 }
