@@ -1,9 +1,9 @@
 {
-  "version": "4.20.0",
-  "versionCode": 52,
-  "apk": "TheVault-4.20.0.apk",
-  "size": 56559314,
-  "sha256": "5be1a08378704a67119849438c18ae797b4498a0af0faf1efaecd91f300ec3c0",
-  "notes": "Category lists can be sorted (name, recently changed, recently added, expiry date). Tap a PDF page to open it full screen with zoom.",
-  "notesHe": "אפשר למיין רשימות בקטגוריה (שם, שונו לאחרונה, נוספו לאחרונה, תאריך תפוגה). לחיצה על עמוד PDF פותחת אותו במסך מלא עם זום."
+  "version": "4.21.0",
+  "versionCode": 53,
+  "apk": "TheVault-4.21.0.apk",
+  "size": 56560386,
+  "sha256": "d096d0709f6cf10c45e84008ba3ad74d04e8da1744629eb56c4e2d6acaf4a5e7",
+  "notes": "Unsaved edits are no longer lost when the vault locks: they're kept encrypted and offered again after unlocking. New: Duplicate an item from its menu.",
+  "notesHe": "שינויים שלא נשמרו כבר לא הולכים לאיבוד כשהכספת ננעלת: הם נשמרים מוצפנים ומוצעים שוב אחרי פתיחה. חדש: שכפול פריט מהתפריט שלו."
 }
