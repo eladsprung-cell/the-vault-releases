@@ -1,9 +1,9 @@
 {
-  "version": "4.12.0",
-  "versionCode": 44,
-  "apk": "TheVault-4.12.0.apk",
-  "size": 56498914,
-  "sha256": "3f6caf5ec4bc9c502f8684ff335aaf6a71d5c533bb1b81be69db4aafa1c6d54f",
-  "notes": "Contacts: share as a contact card, add to the phone's contacts, or import a .vcf file. Checklists: set a trip date, and the travel list warns if your passport has less than 6 months left on that date.",
-  "notesHe": "אנשי קשר: שיתוף ככרטיס איש קשר, הוספה לאנשי הקשר בטלפון, או ייבוא קובץ ‎.vcf. רשימות: אפשר לקבוע תאריך נסיעה, ורשימת הנסיעה מזהירה אם לדרכון נשארו פחות מ-6 חודשי תוקף בתאריך הזה."
+  "version": "4.13.0",
+  "versionCode": 45,
+  "apk": "TheVault-4.13.0.apk",
+  "size": 56518518,
+  "sha256": "f2ef14342b2d8e1dc2bbf674fd4c855ede180801f39896c60a53797052101095",
+  "notes": "Print or share any item as one PDF (details, photos and the pages of its PDFs, from the ⋮ menu). 'Bills that went up' in Spending. Scanned receipts and bank messages read amounts like 1.250,50 and 12,50 correctly. Percentages read correctly in Hebrew.",
+  "notesHe": "הדפסה או שיתוף של כל פריט כ-PDF אחד (פרטים, תמונות ועמודי קובצי ה-PDF שלו, מתפריט ⋮). \"חשבונות שעלו\" בגרפי ההוצאות. קבלות סרוקות והודעות מהבנק קוראים נכון סכומים כמו 1.250,50 ו-12,50. אחוזים מוצגים נכון בעברית."
 }
