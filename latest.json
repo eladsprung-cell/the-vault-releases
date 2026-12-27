@@ -1,9 +1,9 @@
 {
-  "version": "4.24.0",
-  "versionCode": 56,
-  "apk": "TheVault-4.24.0.apk",
-  "size": 56580002,
-  "sha256": "f751aa84ebbc3ecca4f9843f4406b0cbbc4402a98b81ae7cd49e047229165b66",
-  "notes": "Add any item to your home screen as a shortcut (you choose its name; opening it still asks to unlock).",
-  "notesHe": "אפשר להוסיף כל פריט למסך הבית כקיצור (אתם בוחרים את השם; פתיחתו עדיין מבקשת לפתוח את הכספת)."
+  "version": "4.25.0",
+  "versionCode": 57,
+  "apk": "TheVault-4.25.0.apk",
+  "size": 56580006,
+  "sha256": "043c18f59fd70ee59e049072c1bd08910c56c19806a12c59b2ed8e6699500c09",
+  "notes": "Search results now show a short excerpt with your words highlighted, so you see where each match is. Tap a tag on an item to see everything with that tag.",
+  "notesHe": "תוצאות החיפוש מציגות עכשיו קטע קצר עם המילים שחיפשתם מודגשות, כך שרואים איפה כל התאמה. הקשה על תגית בפריט מציגה את כל הפריטים עם התגית הזו."
 }
