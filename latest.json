@@ -1,9 +1,9 @@
 {
-  "version": "4.13.0",
-  "versionCode": 45,
-  "apk": "TheVault-4.13.0.apk",
-  "size": 56518518,
-  "sha256": "f2ef14342b2d8e1dc2bbf674fd4c855ede180801f39896c60a53797052101095",
-  "notes": "Print or share any item as one PDF (details, photos and the pages of its PDFs, from the ⋮ menu). 'Bills that went up' in Spending. Scanned receipts and bank messages read amounts like 1.250,50 and 12,50 correctly. Percentages read correctly in Hebrew.",
-  "notesHe": "הדפסה או שיתוף של כל פריט כ-PDF אחד (פרטים, תמונות ועמודי קובצי ה-PDF שלו, מתפריט ⋮). \"חשבונות שעלו\" בגרפי ההוצאות. קבלות סרוקות והודעות מהבנק קוראים נכון סכומים כמו 1.250,50 ו-12,50. אחוזים מוצגים נכון בעברית."
+  "version": "4.14.0",
+  "versionCode": 46,
+  "apk": "TheVault-4.14.0.apk",
+  "size": 56503894,
+  "sha256": "464dd03519e1d54c14db99a093e7b40585903fe02f086b5860a86df05d0787ba",
+  "notes": "More privacy: your keyboard no longer learns what you type in The Vault (incognito typing), and on Android 14+ spy apps that misuse accessibility can't read its screens. Share a contact from Contacts or WhatsApp straight into The Vault. Small text fixes.",
+  "notesHe": "יותר פרטיות: המקלדת כבר לא לומדת את מה שמקלידים בכספת (הקלדה בסתר), ובאנדרואיד 14 ומעלה אפליקציות ריגול שמנצלות נגישות לא יכולות לקרוא את המסכים שלה. שיתוף איש קשר מאנשי הקשר או מוואטסאפ ישר לכספת. תיקוני טקסט קטנים."
 }
