@@ -1,9 +1,9 @@
 {
-  "version": "4.7.2",
-  "versionCode": 38,
-  "apk": "TheVault-4.7.2.apk",
-  "size": 56165784,
-  "sha256": "4d2c0b287b1e5ad5033ae4b8fdd5ff077c1ca335c78686b5b50bac0024e58765",
-  "notes": "Fixes: items could briefly disappear when saved during text recognition or import · Health report now counts missed doses · Items with the extra lock no longer show their title on the widget or in the calendar · Bulk import stops cleanly if The Vault locks · Taken on the watch also clears the phone notification",
-  "notesHe": "תיקונים: פריטים יכלו להיעלם לרגע בזמן זיהוי טקסט או ייבוא · דוח הבריאות סופר עכשיו גם מנות שהוחמצו · פריטים עם נעילה נוספת כבר לא מציגים את השם בווידג'ט וביומן · ייבוא מרוכז נעצר כראוי אם הכספת ננעלת · נלקח בשעון מנקה גם את ההתראה בטלפון"
+  "version": "4.8.0",
+  "versionCode": 39,
+  "apk": "TheVault-4.8.0.apk",
+  "size": 56169344,
+  "sha256": "a5043d12eb4a6b69cf6cefa1a115a5a2a30dbe0c96061987e68232dd567917a8",
+  "notes": "Autofill can create a strong password when you sign up somewhere, and saves it right away · Add scanned pages to an existing PDF · Car: set the next service by km and get a reminder a week before (estimated from your driving) · A January notification when your Year in review is ready",
+  "notesHe": "המילוי האוטומטי יכול ליצור סיסמה חזקה כשנרשמים למקום חדש, ושומר אותה מיד · הוספת דפים סרוקים ל-PDF קיים · רכב: קביעת הטיפול הבא לפי ק\"מ ותזכורת שבוע לפני (לפי הנסיעות שלך) · התראה בינואר כשהסיכום השנתי מוכן"
 }
