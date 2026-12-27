@@ -1,9 +1,9 @@
 {
-  "version": "4.11.0",
-  "versionCode": 43,
-  "apk": "TheVault-4.11.0.apk",
-  "size": 56496882,
-  "sha256": "ebc6ff1df4f0022952ed070a68b12b96e3a459e7e4ed46c9c5f38296203a97e7",
-  "notes": "Jewish and Israeli holidays in the calendar (offline), a note when a renewal or payment falls on Shabbat or a holiday, 30-day medication adherence, amounts typed in any format (and simple sums like 120+45), a fix for amounts with a comma being saved wrong, and new guide topics.",
-  "notesHe": "חגים יהודיים וישראליים בלוח השנה (בלי אינטרנט), הערה כשחידוש או תשלום יוצא בשבת או בחג, מעקב נטילת תרופות ל-30 יום, הקלדת סכומים בכל פורמט (וגם חישובים פשוטים כמו 120+45), תיקון סכומים עם פסיק שנשמרו לא נכון, ונושאים חדשים במדריך."
+  "version": "4.12.0",
+  "versionCode": 44,
+  "apk": "TheVault-4.12.0.apk",
+  "size": 56498914,
+  "sha256": "3f6caf5ec4bc9c502f8684ff335aaf6a71d5c533bb1b81be69db4aafa1c6d54f",
+  "notes": "Contacts: share as a contact card, add to the phone's contacts, or import a .vcf file. Checklists: set a trip date, and the travel list warns if your passport has less than 6 months left on that date.",
+  "notesHe": "אנשי קשר: שיתוף ככרטיס איש קשר, הוספה לאנשי הקשר בטלפון, או ייבוא קובץ ‎.vcf. רשימות: אפשר לקבוע תאריך נסיעה, ורשימת הנסיעה מזהירה אם לדרכון נשארו פחות מ-6 חודשי תוקף בתאריך הזה."
 }
