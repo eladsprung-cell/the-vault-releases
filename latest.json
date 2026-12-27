@@ -1,9 +1,9 @@
 {
-  "version": "4.9.0",
-  "versionCode": 41,
-  "apk": "TheVault-4.9.0.apk",
-  "size": 56353417,
-  "sha256": "046d92d66eb2bd16494c8032b29bddb42dec1e19cd39669f7ca832ed3c5da4d7",
-  "notes": "New: two-factor codes next to your passwords (and import from Google Authenticator), passkeys (Android 14+), medicine refills with a reminder before they run out, home inventory with a claim PDF, and a children's growth chart with the WHO curves.",
-  "notesHe": "חדש: קודים לאימות דו-שלבי ליד הסיסמאות (וייבוא מ-Google Authenticator), מפתחות גישה (Android 14 ומעלה), חידוש תרופות עם תזכורת לפני שנגמרות, מלאי הבית עם PDF לתביעה, ועקומת גדילה לילדים לפי ארגון הבריאות העולמי."
+  "version": "4.10.0",
+  "versionCode": 42,
+  "apk": "TheVault-4.10.0.apk",
+  "size": 56473938,
+  "sha256": "f65f0c6eb256de58cc8a1b4782c7675a19976b5a22e49b6c9b054bef0624b5f0",
+  "notes": "Smarter search (typos, Hebrew prefixes, phone numbers with dashes), more accurate password strength, typo warnings for ID/card/IBAN numbers, health readings labeled by standard ranges, BMI and head circumference on the growth chart, AI answers without internet, and download all files for offline use.",
+  "notesHe": "חיפוש חכם יותר (טעויות הקלדה, תחיליות בעברית, מספרי טלפון עם מקפים), חוזק סיסמה מדויק יותר, אזהרת טעות במספרי זהות/כרטיס/IBAN, תוויות לפי טווחים מקובלים במדידות בריאות, BMI והיקף ראש בעקומת הגדילה, תשובות AI גם בלי אינטרנט, והורדת כל הקבצים לשימוש בלי אינטרנט."
 }
