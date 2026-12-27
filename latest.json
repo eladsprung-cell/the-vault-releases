@@ -1,9 +1,9 @@
 {
-  "version": "4.23.0",
-  "versionCode": 55,
-  "apk": "TheVault-4.23.0.apk",
-  "size": 56562250,
-  "sha256": "285a0381ef9d97e2b26cbef91fa5ea7b682ff716f4373566b663c0ae917fcb1d",
-  "notes": "New security option: ask for fingerprint or PIN before showing or copying hidden fields and passwords, even when the vault is open (Settings → Security).",
-  "notesHe": "אפשרות אבטחה חדשה: בקשת טביעת אצבע או PIN לפני הצגה או העתקה של שדות מוסתרים וסיסמאות, גם כשהכספת פתוחה (הגדרות ← אבטחה)."
+  "version": "4.24.0",
+  "versionCode": 56,
+  "apk": "TheVault-4.24.0.apk",
+  "size": 56580002,
+  "sha256": "f751aa84ebbc3ecca4f9843f4406b0cbbc4402a98b81ae7cd49e047229165b66",
+  "notes": "Add any item to your home screen as a shortcut (you choose its name; opening it still asks to unlock).",
+  "notesHe": "אפשר להוסיף כל פריט למסך הבית כקיצור (אתם בוחרים את השם; פתיחתו עדיין מבקשת לפתוח את הכספת)."
 }
