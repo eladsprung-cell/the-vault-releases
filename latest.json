@@ -1,9 +1,9 @@
 {
-  "version": "4.19.0",
-  "versionCode": 51,
-  "apk": "TheVault-4.19.0.apk",
-  "size": 56542574,
-  "sha256": "dd2145b5a80310340e20b6f41991a5fc1220756813fa4f4c82e55a446f9677e1",
-  "notes": "Undo right after deleting (one item or a selection). Lists show 'Expires in N days' on items close to their expiry date.",
-  "notesHe": "ביטול מיד אחרי מחיקה (פריט אחד או כמה). ברשימות מופיע 'פג בעוד N ימים' ליד פריטים שהתוקף שלהם מתקרב."
+  "version": "4.20.0",
+  "versionCode": 52,
+  "apk": "TheVault-4.20.0.apk",
+  "size": 56559314,
+  "sha256": "5be1a08378704a67119849438c18ae797b4498a0af0faf1efaecd91f300ec3c0",
+  "notes": "Category lists can be sorted (name, recently changed, recently added, expiry date). Tap a PDF page to open it full screen with zoom.",
+  "notesHe": "אפשר למיין רשימות בקטגוריה (שם, שונו לאחרונה, נוספו לאחרונה, תאריך תפוגה). לחיצה על עמוד PDF פותחת אותו במסך מלא עם זום."
 }
