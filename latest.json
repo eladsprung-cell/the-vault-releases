@@ -1,9 +1,9 @@
 {
-  "version": "4.10.0",
-  "versionCode": 42,
-  "apk": "TheVault-4.10.0.apk",
-  "size": 56473938,
-  "sha256": "f65f0c6eb256de58cc8a1b4782c7675a19976b5a22e49b6c9b054bef0624b5f0",
-  "notes": "Smarter search (typos, Hebrew prefixes, phone numbers with dashes), more accurate password strength, typo warnings for ID/card/IBAN numbers, health readings labeled by standard ranges, BMI and head circumference on the growth chart, AI answers without internet, and download all files for offline use.",
-  "notesHe": "חיפוש חכם יותר (טעויות הקלדה, תחיליות בעברית, מספרי טלפון עם מקפים), חוזק סיסמה מדויק יותר, אזהרת טעות במספרי זהות/כרטיס/IBAN, תוויות לפי טווחים מקובלים במדידות בריאות, BMI והיקף ראש בעקומת הגדילה, תשובות AI גם בלי אינטרנט, והורדת כל הקבצים לשימוש בלי אינטרנט."
+  "version": "4.11.0",
+  "versionCode": 43,
+  "apk": "TheVault-4.11.0.apk",
+  "size": 56496882,
+  "sha256": "ebc6ff1df4f0022952ed070a68b12b96e3a459e7e4ed46c9c5f38296203a97e7",
+  "notes": "Jewish and Israeli holidays in the calendar (offline), a note when a renewal or payment falls on Shabbat or a holiday, 30-day medication adherence, amounts typed in any format (and simple sums like 120+45), a fix for amounts with a comma being saved wrong, and new guide topics.",
+  "notesHe": "חגים יהודיים וישראליים בלוח השנה (בלי אינטרנט), הערה כשחידוש או תשלום יוצא בשבת או בחג, מעקב נטילת תרופות ל-30 יום, הקלדת סכומים בכל פורמט (וגם חישובים פשוטים כמו 120+45), תיקון סכומים עם פסיק שנשמרו לא נכון, ונושאים חדשים במדריך."
 }
