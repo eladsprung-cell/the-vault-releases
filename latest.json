@@ -1,9 +1,9 @@
 {
-  "version": "4.15.0",
-  "versionCode": 47,
-  "apk": "TheVault-4.15.0.apk",
-  "size": 56538526,
-  "sha256": "f3a8e7acfc3c84877a1f04a8213974249797a2318079d421bd3303f92e226d68",
-  "notes": "Notes: **bold**, # headings, - bullets, and tappable links, emails and phone numbers. Security check-up: documents with no expiry date saved (tap to add one).",
-  "notesHe": "הערות: **מודגש**, כותרות עם #, תבליטים עם -, וקישורים, מיילים ומספרי טלפון לחיצים. בדיקת אבטחה: מסמכים בלי תאריך תוקף שמור (לחיצה להוספה)."
+  "version": "4.16.0",
+  "versionCode": 48,
+  "apk": "TheVault-4.16.0.apk",
+  "size": 56539242,
+  "sha256": "2d062edd971d9155bfdf58108150067fd1c87f6309bc51e9b26e5f22e43e2b13",
+  "notes": "PDF viewer: find a word in the document, with highlighted matches (Android 15+). Search now finds the exact text of digital PDFs (statements, policies, invoices) instead of guessing it from the image.",
+  "notesHe": "מציג PDF: חיפוש מילה במסמך עם סימון ההתאמות (אנדרואיד 15 ומעלה). החיפוש מוצא עכשיו את הטקסט המדויק של קובצי PDF דיגיטליים (דפי חשבון, פוליסות, חשבוניות) במקום לנחש אותו מהתמונה."
 }
