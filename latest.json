@@ -1,9 +1,9 @@
 {
-  "version": "4.7.1",
-  "versionCode": 37,
-  "apk": "TheVault-4.7.1.apk",
-  "size": 56165452,
-  "sha256": "ecf5e641064b89e21c5dde57299ce3ae6dd27773dbcb52bc5a67e479a87b7513",
-  "notes": "Fixes The Vault freezing when opening Settings. Includes everything from 4.7.0.",
-  "notesHe": "תיקון: הכספת נתקעה בפתיחת ההגדרות. כולל את כל מה שב-4.7.0."
+  "version": "4.7.2",
+  "versionCode": 38,
+  "apk": "TheVault-4.7.2.apk",
+  "size": 56165784,
+  "sha256": "4d2c0b287b1e5ad5033ae4b8fdd5ff077c1ca335c78686b5b50bac0024e58765",
+  "notes": "Fixes: items could briefly disappear when saved during text recognition or import · Health report now counts missed doses · Items with the extra lock no longer show their title on the widget or in the calendar · Bulk import stops cleanly if The Vault locks · Taken on the watch also clears the phone notification",
+  "notesHe": "תיקונים: פריטים יכלו להיעלם לרגע בזמן זיהוי טקסט או ייבוא · דוח הבריאות סופר עכשיו גם מנות שהוחמצו · פריטים עם נעילה נוספת כבר לא מציגים את השם בווידג'ט וביומן · ייבוא מרוכז נעצר כראוי אם הכספת ננעלת · נלקח בשעון מנקה גם את ההתראה בטלפון"
 }
