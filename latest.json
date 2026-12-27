@@ -1,9 +1,9 @@
 {
-  "version": "4.17.0",
-  "versionCode": 49,
-  "apk": "TheVault-4.17.0.apk",
-  "size": 56541138,
-  "sha256": "0ce1d8a40794b2dad03495f5e2065e4d4344b0027e8d05a0de5842239bc0083f",
-  "notes": "New item type: Wi-Fi network, with a QR code guests scan to join. Scans now understand dates written with month names (e.g. 15 March 2027, 15 MAR 27).",
-  "notesHe": "סוג פריט חדש: רשת Wi-Fi, עם קוד QR שאורחים סורקים כדי להתחבר. סריקות מבינות עכשיו תאריכים שכתובים עם שם החודש (למשל 15 במרץ 2027)."
+  "version": "4.18.0",
+  "versionCode": 50,
+  "apk": "TheVault-4.18.0.apk",
+  "size": 56541834,
+  "sha256": "5ca06970981d070925f0c629829bfffecbe7374cf9df8663c9fbec24d438bcc6",
+  "notes": "Search: quick filters (favorites, has files, expiring in 3 months, has reminders). Passports get an extra expiry alert 6 months ahead.",
+  "notesHe": "חיפוש: מסננים מהירים (מועדפים, עם קבצים, פג תוקף בתוך 3 חודשים, עם תזכורות). לדרכונים מגיעה התראת תוקף נוספת חצי שנה מראש."
 }
