@@ -1,9 +1,9 @@
 {
-  "version": "4.8.0",
-  "versionCode": 39,
-  "apk": "TheVault-4.8.0.apk",
-  "size": 56169344,
-  "sha256": "a5043d12eb4a6b69cf6cefa1a115a5a2a30dbe0c96061987e68232dd567917a8",
-  "notes": "Autofill can create a strong password when you sign up somewhere, and saves it right away · Add scanned pages to an existing PDF · Car: set the next service by km and get a reminder a week before (estimated from your driving) · A January notification when your Year in review is ready",
-  "notesHe": "המילוי האוטומטי יכול ליצור סיסמה חזקה כשנרשמים למקום חדש, ושומר אותה מיד · הוספת דפים סרוקים ל-PDF קיים · רכב: קביעת הטיפול הבא לפי ק\"מ ותזכורת שבוע לפני (לפי הנסיעות שלך) · התראה בינואר כשהסיכום השנתי מוכן"
+  "version": "4.8.1",
+  "versionCode": 40,
+  "apk": "TheVault-4.8.1.apk",
+  "size": 56169960,
+  "sha256": "a76af7ec1cd66c8b5f89d836341295e1f7306fef053de7c29f65639f68397caf",
+  "notes": "Security: scanned pages and the printed emergency card no longer stay as readable copies on the phone · Generating a password on a change-password page no longer leaves a duplicate login · Small text fixes",
+  "notesHe": "אבטחה: דפים סרוקים וכרטיס החירום המודפס כבר לא נשארים כעותקים קריאים בטלפון · יצירת סיסמה בדף שינוי סיסמה כבר לא משאירה כניסה כפולה · תיקוני טקסט קטנים"
 }
