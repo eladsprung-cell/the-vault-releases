@@ -1,9 +1,9 @@
 {
-  "version": "4.22.0",
-  "versionCode": 54,
-  "apk": "TheVault-4.22.0.apk",
-  "size": 56560546,
-  "sha256": "7ddc7131be057afb6edd2685bc9f2f64d6a69c1f5397a2a1e792b61538689422",
-  "notes": "Reminder, expiry and renewal notifications have 'In 1 hour' and 'Tomorrow' buttons. Phone numbers, emails and links in fields are tappable.",
-  "notesHe": "בהתראות על תזכורות, תפוגה וחידושים יש כפתורי 'בעוד שעה' ו'מחר'. מספרי טלפון, מיילים וקישורים בשדות לחיצים."
+  "version": "4.23.0",
+  "versionCode": 55,
+  "apk": "TheVault-4.23.0.apk",
+  "size": 56562250,
+  "sha256": "285a0381ef9d97e2b26cbef91fa5ea7b682ff716f4373566b663c0ae917fcb1d",
+  "notes": "New security option: ask for fingerprint or PIN before showing or copying hidden fields and passwords, even when the vault is open (Settings → Security).",
+  "notesHe": "אפשרות אבטחה חדשה: בקשת טביעת אצבע או PIN לפני הצגה או העתקה של שדות מוסתרים וסיסמאות, גם כשהכספת פתוחה (הגדרות ← אבטחה)."
 }
