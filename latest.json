@@ -1,9 +1,9 @@
 {
-  "version": "4.18.0",
-  "versionCode": 50,
-  "apk": "TheVault-4.18.0.apk",
-  "size": 56541834,
-  "sha256": "5ca06970981d070925f0c629829bfffecbe7374cf9df8663c9fbec24d438bcc6",
-  "notes": "Search: quick filters (favorites, has files, expiring in 3 months, has reminders). Passports get an extra expiry alert 6 months ahead.",
-  "notesHe": "חיפוש: מסננים מהירים (מועדפים, עם קבצים, פג תוקף בתוך 3 חודשים, עם תזכורות). לדרכונים מגיעה התראת תוקף נוספת חצי שנה מראש."
+  "version": "4.19.0",
+  "versionCode": 51,
+  "apk": "TheVault-4.19.0.apk",
+  "size": 56542574,
+  "sha256": "dd2145b5a80310340e20b6f41991a5fc1220756813fa4f4c82e55a446f9677e1",
+  "notes": "Undo right after deleting (one item or a selection). Lists show 'Expires in N days' on items close to their expiry date.",
+  "notesHe": "ביטול מיד אחרי מחיקה (פריט אחד או כמה). ברשימות מופיע 'פג בעוד N ימים' ליד פריטים שהתוקף שלהם מתקרב."
 }
