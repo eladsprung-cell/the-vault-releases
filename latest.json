@@ -1,9 +1,9 @@
 {
-  "version": "4.16.0",
-  "versionCode": 48,
-  "apk": "TheVault-4.16.0.apk",
-  "size": 56539242,
-  "sha256": "2d062edd971d9155bfdf58108150067fd1c87f6309bc51e9b26e5f22e43e2b13",
-  "notes": "PDF viewer: find a word in the document, with highlighted matches (Android 15+). Search now finds the exact text of digital PDFs (statements, policies, invoices) instead of guessing it from the image.",
-  "notesHe": "מציג PDF: חיפוש מילה במסמך עם סימון ההתאמות (אנדרואיד 15 ומעלה). החיפוש מוצא עכשיו את הטקסט המדויק של קובצי PDF דיגיטליים (דפי חשבון, פוליסות, חשבוניות) במקום לנחש אותו מהתמונה."
+  "version": "4.17.0",
+  "versionCode": 49,
+  "apk": "TheVault-4.17.0.apk",
+  "size": 56541138,
+  "sha256": "0ce1d8a40794b2dad03495f5e2065e4d4344b0027e8d05a0de5842239bc0083f",
+  "notes": "New item type: Wi-Fi network, with a QR code guests scan to join. Scans now understand dates written with month names (e.g. 15 March 2027, 15 MAR 27).",
+  "notesHe": "סוג פריט חדש: רשת Wi-Fi, עם קוד QR שאורחים סורקים כדי להתחבר. סריקות מבינות עכשיו תאריכים שכתובים עם שם החודש (למשל 15 במרץ 2027)."
 }
