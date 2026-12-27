@@ -1,9 +1,9 @@
 {
-  "version": "4.7.0",
-  "versionCode": 36,
-  "apk": "TheVault-4.7.0.apk",
+  "version": "4.7.1",
+  "versionCode": 37,
+  "apk": "TheVault-4.7.1.apk",
   "size": 56165452,
-  "sha256": "61de6f244aceb546660b8615d12c792ccb0e40f9f5a1e0fd6fae4d18202be95b",
-  "notes": "Renewal checklists for expiring documents · Monthly health report (PDF) · Bulk import from Google Keep, many photos or a folder · Galaxy Watch tiles (separate watch app) · Letters can hold photos, voice and files · Translate notes · Travel mode can hide what others shared with you · Extra lock now also covers autofill and search · Automatic backups include files kept only in Google Drive · Fixes and polish",
-  "notesHe": "רשימות לחידוש מסמכים שפג תוקפם · דוח בריאות חודשי (PDF) · ייבוא מרוכז מ-Google Keep, הרבה תמונות או תיקייה · אריחים בשעון Galaxy (אפליקציית שעון נפרדת) · מכתבים יכולים לכלול תמונות, קול וקבצים · תרגום הערות · מצב נסיעה יכול להסתיר את מה שאחרים שיתפו איתך · נעילה נוספת חלה גם על מילוי אוטומטי וחיפוש · גיבויים אוטומטיים כוללים קבצים שנמצאים רק ב-Google Drive · תיקונים ושיפורים"
+  "sha256": "ecf5e641064b89e21c5dde57299ce3ae6dd27773dbcb52bc5a67e479a87b7513",
+  "notes": "Fixes The Vault freezing when opening Settings. Includes everything from 4.7.0.",
+  "notesHe": "תיקון: הכספת נתקעה בפתיחת ההגדרות. כולל את כל מה שב-4.7.0."
 }
