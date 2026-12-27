@@ -1,9 +1,9 @@
 {
-  "version": "4.21.0",
-  "versionCode": 53,
-  "apk": "TheVault-4.21.0.apk",
-  "size": 56560386,
-  "sha256": "d096d0709f6cf10c45e84008ba3ad74d04e8da1744629eb56c4e2d6acaf4a5e7",
-  "notes": "Unsaved edits are no longer lost when the vault locks: they're kept encrypted and offered again after unlocking. New: Duplicate an item from its menu.",
-  "notesHe": "שינויים שלא נשמרו כבר לא הולכים לאיבוד כשהכספת ננעלת: הם נשמרים מוצפנים ומוצעים שוב אחרי פתיחה. חדש: שכפול פריט מהתפריט שלו."
+  "version": "4.22.0",
+  "versionCode": 54,
+  "apk": "TheVault-4.22.0.apk",
+  "size": 56560546,
+  "sha256": "7ddc7131be057afb6edd2685bc9f2f64d6a69c1f5397a2a1e792b61538689422",
+  "notes": "Reminder, expiry and renewal notifications have 'In 1 hour' and 'Tomorrow' buttons. Phone numbers, emails and links in fields are tappable.",
+  "notesHe": "בהתראות על תזכורות, תפוגה וחידושים יש כפתורי 'בעוד שעה' ו'מחר'. מספרי טלפון, מיילים וקישורים בשדות לחיצים."
 }
