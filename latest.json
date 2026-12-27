@@ -1,9 +1,9 @@
 {
-  "version": "4.14.0",
-  "versionCode": 46,
-  "apk": "TheVault-4.14.0.apk",
-  "size": 56503894,
-  "sha256": "464dd03519e1d54c14db99a093e7b40585903fe02f086b5860a86df05d0787ba",
-  "notes": "More privacy: your keyboard no longer learns what you type in The Vault (incognito typing), and on Android 14+ spy apps that misuse accessibility can't read its screens. Share a contact from Contacts or WhatsApp straight into The Vault. Small text fixes.",
-  "notesHe": "יותר פרטיות: המקלדת כבר לא לומדת את מה שמקלידים בכספת (הקלדה בסתר), ובאנדרואיד 14 ומעלה אפליקציות ריגול שמנצלות נגישות לא יכולות לקרוא את המסכים שלה. שיתוף איש קשר מאנשי הקשר או מוואטסאפ ישר לכספת. תיקוני טקסט קטנים."
+  "version": "4.15.0",
+  "versionCode": 47,
+  "apk": "TheVault-4.15.0.apk",
+  "size": 56538526,
+  "sha256": "f3a8e7acfc3c84877a1f04a8213974249797a2318079d421bd3303f92e226d68",
+  "notes": "Notes: **bold**, # headings, - bullets, and tappable links, emails and phone numbers. Security check-up: documents with no expiry date saved (tap to add one).",
+  "notesHe": "הערות: **מודגש**, כותרות עם #, תבליטים עם -, וקישורים, מיילים ומספרי טלפון לחיצים. בדיקת אבטחה: מסמכים בלי תאריך תוקף שמור (לחיצה להוספה)."
 }
