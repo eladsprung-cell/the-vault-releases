@@ -1,9 +1,9 @@
 {
-  "version": "4.50.0",
-  "versionCode": 82,
-  "apk": "TheVault-4.50.0.apk",
+  "version": "4.51.0",
+  "versionCode": 83,
+  "apk": "TheVault-4.51.0.apk",
   "size": 56624450,
-  "sha256": "73edb361106d1855d918e9489ffd59264ac0fc61e768c73623e2c27df5fd3fe4",
-  "notes": "Fixes: medication alarms and times stay exact on the day the clock changes; bank files with US dates (12/25/2026) or European amounts (1.234,50) import correctly, and impossible dates like 31/02 are skipped instead of guessed.",
-  "notesHe": "תיקונים: התראות ושעות התרופות מדויקות גם ביום מעבר השעון; קבצי בנק עם תאריכים אמריקאיים (12/25/2026) או סכומים אירופאיים (1.234,50) נטענים נכון, ותאריכים בלתי אפשריים כמו 31/02 מדולגים במקום להתפרש לא נכון."
+  "sha256": "43b7ed92049d96b44b98ad4ec909176b9d991d30da14a995193c08380041de9f",
+  "notes": "Fixes: scanned receipts pick the real total (not the subtotal, VAT, cash paid or change), and 'bills that went up' no longer flags a café or shop you visit often.",
+  "notesHe": "תיקונים: קבלות סרוקות מזהות את הסכום הסופי האמיתי (לא סכום ביניים, מע\"מ, מזומן ששולם או עודף), ו'חשבונות שעלו' כבר לא מסמן בית קפה או חנות שאתם מבקרים בהם הרבה."
 }
