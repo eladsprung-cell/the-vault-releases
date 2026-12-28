@@ -1,9 +1,9 @@
 {
-  "version": "4.31.0",
-  "versionCode": 63,
-  "apk": "TheVault-4.31.0.apk",
+  "version": "4.32.0",
+  "versionCode": 64,
+  "apk": "TheVault-4.32.0.apk",
   "size": 56598990,
-  "sha256": "7940d6657d64d82c77933f38a10d282e3998382a921738ccbca785e92a4d1f7c",
-  "notes": "The Upcoming tab shows a small number when something is due today or a payment is past due.",
-  "notesHe": "בלשונית 'קרובים' מופיע מספר קטן כשמשהו מגיע היום או כשתשלום עבר את המועד."
+  "sha256": "66cc9aa4922e2a358c409d2523a136dc703dd822b9ee09943cb9a3f8d6a36150",
+  "notes": "Swipe items in a list: one way to star them, the other way to delete (with Undo). Search highlights now also catch words written with niqqud.",
+  "notesHe": "החלקה על פריטים ברשימה: לכיוון אחד לסימון כמועדף, לכיוון השני למחיקה (עם ביטול). הדגשות החיפוש מזהות עכשיו גם מילים עם ניקוד."
 }
