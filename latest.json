@@ -1,9 +1,9 @@
 {
-  "version": "4.85.0",
-  "versionCode": 117,
-  "apk": "TheVault-4.85.0.apk",
-  "size": 56645162,
-  "sha256": "4b73736d000cef7c9cb4e6f6b05569a8a98cbdca428c92fad532177333220b1c",
-  "notes": "New: Settings → Tags. See all your tags and how many items use each; rename a tag, merge two tags into one, or remove a tag from every item at once. Smart folders that use the tag follow along.",
-  "notesHe": "חדש: הגדרות ← תגיות. רואים את כל התגיות וכמה פריטים משתמשים בכל אחת; אפשר לשנות שם של תגית, למזג שתי תגיות לאחת או להסיר תגית מכל הפריטים בבת אחת. תיקיות חכמות שמשתמשות בתגית מתעדכנות בהתאם."
+  "version": "4.86.0",
+  "versionCode": 118,
+  "apk": "TheVault-4.86.0.apk",
+  "size": 56645290,
+  "sha256": "d5fc5a2924857d77f34630e2ac705096e0003b8d9f3b63cf1be4ffc012672ede",
+  "notes": "Importing contacts (a .vcf file): a contact's birthday is now added to Important dates too, with its yearly reminder.",
+  "notesHe": "ייבוא אנשי קשר (קובץ ‎.vcf): יום ההולדת של איש הקשר נוסף עכשיו גם לתאריכים חשובים, עם תזכורת שנתית."
 }
