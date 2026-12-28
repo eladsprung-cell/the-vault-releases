@@ -1,9 +1,9 @@
 {
-  "version": "4.36.0",
-  "versionCode": 68,
-  "apk": "TheVault-4.36.0.apk",
-  "size": 56601498,
-  "sha256": "491a37a5a4e5dd86e54f1e25b21cfc86acb343269c4bd2c2cbcd1538d4b429e2",
-  "notes": "Reminders can also notify you earlier: 1 hour, 1 day or 1 week before. Guide and settings search now find words in any order and with Hebrew prefixes.",
-  "notesHe": "תזכורות יכולות להתריע גם מוקדם יותר: שעה, יום או שבוע לפני. החיפוש במדריך ובהגדרות מוצא מילים בכל סדר וגם עם תחיליות."
+  "version": "4.37.0",
+  "versionCode": 69,
+  "apk": "TheVault-4.37.0.apk",
+  "size": 56602814,
+  "sha256": "30deb387aefd67adedd2befea93718ccd0c2dbf133af3470aa24d07f2e8ab18a",
+  "notes": "New: check a backup file. The Vault opens it with your password and reads it all through, without changing anything, so you know the backup will work when you need it.",
+  "notesHe": "חדש: בדיקת קובץ גיבוי. הכספת פותחת אותו עם הסיסמה וקוראת את כולו, בלי לשנות שום דבר, כדי שתדעו שהגיבוי יעבוד כשתצטרכו אותו."
 }
