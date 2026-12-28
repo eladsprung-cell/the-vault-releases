@@ -1,9 +1,9 @@
 {
-  "version": "4.81.0",
-  "versionCode": 113,
-  "apk": "TheVault-4.81.0.apk",
+  "version": "4.82.0",
+  "versionCode": 114,
+  "apk": "TheVault-4.82.0.apk",
   "size": 56642430,
-  "sha256": "b293ac55406ca85ca2a6afbdaae190c6df8e50499bd5e2f3b14af12519946594",
-  "notes": "Birthdays and memorial days on the Hebrew calendar: new 'After sunset' switch. If someone was born or passed away after sunset, the Hebrew date (and the yearly reminder) moves to the next day, as the Hebrew day starts at sunset.",
-  "notesHe": "ימי הולדת וימי זיכרון לפי הלוח העברי: מתג חדש 'אחרי השקיעה'. אם מישהו נולד או נפטר אחרי השקיעה, התאריך העברי (והתזכורת השנתית) עוברים ליום הבא, כי היום העברי מתחיל בשקיעה."
+  "sha256": "8297d3a619ffbe088779ac233c419e85605c42f418bead6d827c622967d04f63",
+  "notes": "Duplicate finder: an archived old version (e.g. your expired passport kept after renewing it) is no longer suggested as a copy of the current item.",
+  "notesHe": "מאתר הכפילויות: גרסה ישנה בארכיון (למשל דרכון שפג תוקפו ונשמר אחרי החידוש) כבר לא מוצעת ככפילות של הפריט הנוכחי."
 }
