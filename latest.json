@@ -1,9 +1,9 @@
 {
-  "version": "4.27.0",
-  "versionCode": 59,
-  "apk": "TheVault-4.27.0.apk",
-  "size": 56581610,
-  "sha256": "f43c6fb72586fb36b508dd942893c86c8e04f31a97cee8fb212140fbe3c5245c",
-  "notes": "Items now show when they were added and last changed. The security checkup lists bank, insurance, doctor and contact details not updated in over 2 years.",
-  "notesHe": "פריטים מציגים עכשיו מתי נוספו ומתי עודכנו לאחרונה. בדיקת האבטחה מציגה פרטי בנק, ביטוח, רופאים ואנשי קשר שלא עודכנו יותר משנתיים."
+  "version": "4.28.0",
+  "versionCode": 60,
+  "apk": "TheVault-4.28.0.apk",
+  "size": 56581838,
+  "sha256": "25b1c0c360072d45df3c4788d7ba7f8a2e852abdf4d588e4e134912a05ec16df",
+  "notes": "Quick expiry picks (in 1, 5 or 10 years) when adding a document. Long card and IBAN numbers are shown in groups of 4, easier to read.",
+  "notesHe": "בחירה מהירה של תוקף (בעוד שנה, 5 או 10 שנים) בהוספת מסמך. מספרי כרטיס ו-IBAN ארוכים מוצגים בקבוצות של 4, קל יותר לקרוא."
 }
