@@ -1,9 +1,9 @@
 {
-  "version": "4.86.0",
-  "versionCode": 118,
-  "apk": "TheVault-4.86.0.apk",
-  "size": 56645290,
-  "sha256": "d5fc5a2924857d77f34630e2ac705096e0003b8d9f3b63cf1be4ffc012672ede",
-  "notes": "Importing contacts (a .vcf file): a contact's birthday is now added to Important dates too, with its yearly reminder.",
-  "notesHe": "ייבוא אנשי קשר (קובץ ‎.vcf): יום ההולדת של איש הקשר נוסף עכשיו גם לתאריכים חשובים, עם תזכורת שנתית."
+  "version": "4.87.0",
+  "versionCode": 119,
+  "apk": "TheVault-4.87.0.apk",
+  "size": 56661674,
+  "sha256": "b72dfc52d578579620b2fb546469dfbb7bd35c6d539360a5c93fb3c489e4f760",
+  "notes": "Vaccines: once you record the booster, the earlier entry stops showing as due and stops reminding you. Growth charts: a corrected measurement on the same day replaces the first one instead of adding a second point. Subscriptions: the monthly total and the yearly summary now count the same subscriptions.",
+  "notesHe": "חיסונים: אחרי שרושמים את מנת הדחף, הרשומה הקודמת מפסיקה להופיע כמתוכננת ולהזכיר. עקומות גדילה: מדידה מתוקנת באותו יום מחליפה את הראשונה במקום להוסיף נקודה שנייה. מינויים: הסכום החודשי והסיכום השנתי סופרים עכשיו את אותם מינויים."
 }
