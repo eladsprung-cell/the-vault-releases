@@ -1,9 +1,9 @@
 {
-  "version": "4.63.0",
-  "versionCode": 95,
-  "apk": "TheVault-4.63.0.apk",
+  "version": "4.64.0",
+  "versionCode": 96,
+  "apk": "TheVault-4.64.0.apk",
   "size": 56641350,
-  "sha256": "e2091839739ae29bf10910bfc336fc4860715c6dee406022943aeba09c4fc0c2",
-  "notes": "Contacts: a phone number now matches however it's written (+972-2-…, 00972…, 02-…), so importing contacts doesn't add someone you already have. The duplicate finder also points out two contacts with the same phone number.",
-  "notesHe": "אנשי קשר: מספר טלפון מזוהה עכשיו בכל צורת כתיבה (‎+972-2-…,‏ 00972…,‏ 02-…), כך שייבוא אנשי קשר לא מוסיף מישהו שכבר קיים. מאתר הכפילויות מציג גם שני אנשי קשר עם אותו מספר טלפון."
+  "sha256": "21a20b049fac8a48c264536989f8e594b4bc8bb9f6e407ba933fd449baa619d4",
+  "notes": "Phone numbers: bank text messages from a sender written as 00972… are recognized, and the WhatsApp button works for numbers saved like '+972 054…'.",
+  "notesHe": "מספרי טלפון: הודעות בנק משולח שכתוב ‎00972…‏ מזוהות, וכפתור הוואטסאפ עובד גם למספרים ששמורים כמו '‎+972 054…'."
 }
