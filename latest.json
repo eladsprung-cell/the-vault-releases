@@ -1,9 +1,9 @@
 {
-  "version": "4.80.0",
-  "versionCode": 112,
-  "apk": "TheVault-4.80.0.apk",
-  "size": 56642138,
-  "sha256": "379331341c57b048bfc6e7fd419a749ff8757fabd64274ea532c6b1910fa583c",
-  "notes": "Birthdays kept on both calendars: when the Hebrew date falls in the next year (e.g. a December birthday whose Hebrew date is in January), the age shown is now correct instead of one year too many.",
-  "notesHe": "ימי הולדת לפי שני הלוחות: כשהתאריך העברי נופל בשנה הבאה (למשל יום הולדת בדצמבר שהתאריך העברי שלו בינואר), הגיל שמוצג נכון עכשיו ולא גדול בשנה."
+  "version": "4.81.0",
+  "versionCode": 113,
+  "apk": "TheVault-4.81.0.apk",
+  "size": 56642430,
+  "sha256": "b293ac55406ca85ca2a6afbdaae190c6df8e50499bd5e2f3b14af12519946594",
+  "notes": "Birthdays and memorial days on the Hebrew calendar: new 'After sunset' switch. If someone was born or passed away after sunset, the Hebrew date (and the yearly reminder) moves to the next day, as the Hebrew day starts at sunset.",
+  "notesHe": "ימי הולדת וימי זיכרון לפי הלוח העברי: מתג חדש 'אחרי השקיעה'. אם מישהו נולד או נפטר אחרי השקיעה, התאריך העברי (והתזכורת השנתית) עוברים ליום הבא, כי היום העברי מתחיל בשקיעה."
 }
