@@ -1,9 +1,9 @@
 {
-  "version": "4.92.0",
-  "versionCode": 124,
-  "apk": "TheVault-4.92.0.apk",
+  "version": "4.93.0",
+  "versionCode": 125,
+  "apk": "TheVault-4.93.0.apk",
   "size": 56661674,
-  "sha256": "92f098fd0b7618fa2d3e91885501022937231d6f6d90e469e023bfbd6b86fb63",
-  "notes": "Loans: if you change a loan's payment day, the 'payments left' count now matches the list (payments marked on the old day no longer count as paid).",
-  "notesHe": "הלוואות: אם משנים את יום התשלום של הלוואה, מספר 'התשלומים שנותרו' תואם עכשיו לרשימה (תשלומים שסומנו ביום הישן כבר לא נספרים כמשולמים)."
+  "sha256": "c31d195f08473296977da4096fd4e54eff7ae6496e314f9a6ce84e96987a69f0",
+  "notes": "Bills and loans: when you change the payment day, payments you already marked as paid move to the new day with it (no need to mark them again). Money amounts that come out of currency conversion show cleanly (100 instead of 100.00).",
+  "notesHe": "חשבונות והלוואות: כשמשנים את יום התשלום, תשלומים שכבר סומנו כמשולמים עוברים איתו ליום החדש (אין צורך לסמן מחדש). סכומים שמגיעים מהמרת מטבע מוצגים נקי (100 במקום 100.00)."
 }
