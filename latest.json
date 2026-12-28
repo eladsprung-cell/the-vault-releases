@@ -1,9 +1,9 @@
 {
-  "version": "4.34.0",
-  "versionCode": 66,
-  "apk": "TheVault-4.34.0.apk",
-  "size": 56600614,
-  "sha256": "59ef5a5a9d04d9e3d7aff9dcdacbbcbb99ae684ae0c8a80ccd449749ee127e2a",
-  "notes": "Undo after marking a payment paid. When you add an item with the same title as one you already have, The Vault offers to open the existing one.",
-  "notesHe": "אפשר לבטל סימון תשלום כשולם. כשמוסיפים פריט עם אותה כותרת כמו פריט קיים, הכספת מציעה לפתוח את הקיים."
+  "version": "4.35.0",
+  "versionCode": 67,
+  "apk": "TheVault-4.35.0.apk",
+  "size": 56600734,
+  "sha256": "f9f13298b4b4d7057db99a0bbe2ec16686453de77c779c2694981061a233c08c",
+  "notes": "Settings has a search button: type what you're looking for and jump straight to that setting.",
+  "notesHe": "בהגדרות יש כפתור חיפוש: מקלידים מה מחפשים וקופצים ישר להגדרה."
 }
