@@ -1,9 +1,9 @@
 {
-  "version": "4.46.0",
-  "versionCode": 78,
-  "apk": "TheVault-4.46.0.apk",
+  "version": "4.47.0",
+  "versionCode": 79,
+  "apk": "TheVault-4.47.0.apk",
   "size": 56624450,
-  "sha256": "a304b3f92fb07da027e778b1804ca1ef7746fdacc23d7f11582692f18d74861b",
-  "notes": "Fixes: card numbers no longer appear in reverse order in Hebrew, amounts show as 72.50 (not 72.5), weekday lists have commas, and 'Find duplicates' no longer flags items just because they're paid with the same card.",
-  "notesHe": "תיקונים: מספרי כרטיסים כבר לא מוצגים בסדר הפוך בעברית, סכומים מוצגים כ-72.50 (ולא 72.5), רשימות ימים מופרדות בפסיקים, ו'איתור כפילויות' כבר לא מסמן פריטים רק כי הם משולמים באותו כרטיס."
+  "sha256": "cbd735d739d4d267ca5b52f127176eb50ed929080ba8be6c4d719e3f63ff7dd6",
+  "notes": "Fixes: today's medication dose isn't counted as missed before you mark it; declined or cancelled card charges are no longer logged as spending; password autofill is stricter about which website gets which password.",
+  "notesHe": "תיקונים: המנה של היום כבר לא נספרת כ'הוחמצה' לפני שסימנתם אותה; חיובים שנדחו או בוטלו כבר לא נרשמים כהוצאה; מילוי הסיסמאות האוטומטי מחמיר יותר באיזה אתר מקבל איזו סיסמה."
 }
