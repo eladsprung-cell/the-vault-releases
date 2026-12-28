@@ -1,9 +1,9 @@
 {
-  "version": "4.49.0",
-  "versionCode": 81,
-  "apk": "TheVault-4.49.0.apk",
+  "version": "4.50.0",
+  "versionCode": 82,
+  "apk": "TheVault-4.50.0.apk",
   "size": 56624450,
-  "sha256": "eb731b0a50f831593e0f7b2be6952e7953b22311f70ae5e3b220da4fd358f32f",
-  "notes": "Fixes: bills shared from email read the right amount (not a date, VAT or subtotal line) and the right company; 'in N days' counts stay correct when the clock changes for summer/winter time.",
-  "notesHe": "תיקונים: חשבונות ששותפו ממייל מזהים את הסכום הנכון (לא תאריך, שורת מע\"מ או סכום ביניים) ואת החברה הנכונה; ספירת 'בעוד N ימים' נשארת נכונה במעבר שעון קיץ/חורף."
+  "sha256": "73edb361106d1855d918e9489ffd59264ac0fc61e768c73623e2c27df5fd3fe4",
+  "notes": "Fixes: medication alarms and times stay exact on the day the clock changes; bank files with US dates (12/25/2026) or European amounts (1.234,50) import correctly, and impossible dates like 31/02 are skipped instead of guessed.",
+  "notesHe": "תיקונים: התראות ושעות התרופות מדויקות גם ביום מעבר השעון; קבצי בנק עם תאריכים אמריקאיים (12/25/2026) או סכומים אירופאיים (1.234,50) נטענים נכון, ותאריכים בלתי אפשריים כמו 31/02 מדולגים במקום להתפרש לא נכון."
 }
