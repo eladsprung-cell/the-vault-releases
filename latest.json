@@ -1,9 +1,9 @@
 {
-  "version": "4.72.0",
-  "versionCode": 104,
-  "apk": "TheVault-4.72.0.apk",
+  "version": "4.73.0",
+  "versionCode": 105,
+  "apk": "TheVault-4.73.0.apk",
   "size": 56641462,
-  "sha256": "6f47d97dd41028c1f249c59749078b0a86ef12455260d8f267675f7bba1d24e9",
-  "notes": "Passwords: autofill suggests your current logins first (archived ones, like closed accounts, come last, and saving a new password updates the current login, not an archived copy). Password health in the checkup and on the passwords screen now counts the same logins: archived ones and logins without a password are left out, so an old closed account no longer marks a password as reused.",
-  "notesHe": "סיסמאות: המילוי האוטומטי מציע קודם את פרטי ההתחברות הנוכחיים (כאלה שבארכיון, כמו חשבונות סגורים, מופיעים אחרונים, ושמירת סיסמה חדשה מעדכנת את הנוכחי ולא עותק בארכיון). בריאות הסיסמאות בבדיקת הכספת ובמסך הסיסמאות סופרת עכשיו אותם פרטים: כאלה שבארכיון וכאלה בלי סיסמה לא נספרים, כך שחשבון ישן וסגור כבר לא מסמן סיסמה כחוזרת."
+  "sha256": "1747b1dab78fc4bad4816ba6c11ae713338d0f01dbfa9bddd73b750364bab566",
+  "notes": "Home's 'Expiring soon' list now matches Upcoming and your alerts (items still in 'To sort' show there once you sort them). Vault checkup: the 'documents without an expiry date' list no longer includes archived documents, matching its score.",
+  "notesHe": "הרשימה 'פג תוקף בקרוב' בבית תואמת עכשיו את 'קרוב' ואת ההתראות (פריטים שעדיין ב'למיון' יופיעו שם אחרי שממיינים אותם). בדיקת הכספת: הרשימה 'מסמכים בלי תאריך תפוגה' כבר לא כוללת מסמכים בארכיון, בהתאם לציון."
 }
