@@ -1,9 +1,9 @@
 {
-  "version": "4.47.0",
-  "versionCode": 79,
-  "apk": "TheVault-4.47.0.apk",
+  "version": "4.48.0",
+  "versionCode": 80,
+  "apk": "TheVault-4.48.0.apk",
   "size": 56624450,
-  "sha256": "cbd735d739d4d267ca5b52f127176eb50ed929080ba8be6c4d719e3f63ff7dd6",
-  "notes": "Fixes: today's medication dose isn't counted as missed before you mark it; declined or cancelled card charges are no longer logged as spending; password autofill is stricter about which website gets which password.",
-  "notesHe": "תיקונים: המנה של היום כבר לא נספרת כ'הוחמצה' לפני שסימנתם אותה; חיובים שנדחו או בוטלו כבר לא נרשמים כהוצאה; מילוי הסיסמאות האוטומטי מחמיר יותר באיזה אתר מקבל איזו סיסמה."
+  "sha256": "4fa8c3f35cd7b5b88c2800be16777f8f47ca93e4b55c5c230487430d118b4e54",
+  "notes": "More accurate sorting: spending categories and auto-sort rules match whole words (Super-Pharm is now Health, not Groceries; a 'car' rule no longer catches 'card'), and subscriptions you stopped paying are no longer suggested.",
+  "notesHe": "מיון מדויק יותר: קטגוריות ההוצאות וכללי המיון מתאימים מילים שלמות (סופר-פארם עכשיו בבריאות ולא בסופר; כלל 'רכב' לא תופס מילים אחרות), ומנויים שהפסקתם לשלם כבר לא מוצעים."
 }
