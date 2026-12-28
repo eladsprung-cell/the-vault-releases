@@ -1,9 +1,9 @@
 {
-  "version": "4.32.0",
-  "versionCode": 64,
-  "apk": "TheVault-4.32.0.apk",
-  "size": 56598990,
-  "sha256": "66cc9aa4922e2a358c409d2523a136dc703dd822b9ee09943cb9a3f8d6a36150",
-  "notes": "Swipe items in a list: one way to star them, the other way to delete (with Undo). Search highlights now also catch words written with niqqud.",
-  "notesHe": "החלקה על פריטים ברשימה: לכיוון אחד לסימון כמועדף, לכיוון השני למחיקה (עם ביטול). הדגשות החיפוש מזהות עכשיו גם מילים עם ניקוד."
+  "version": "4.33.0",
+  "versionCode": 65,
+  "apk": "TheVault-4.33.0.apk",
+  "size": 56600346,
+  "sha256": "3b9890b62e1dbb5a3025a474a63e2aca4727a29ec9df887ef1481649fa4070b4",
+  "notes": "Mark a payment as paid right from the Upcoming screen. The guide explains swiping in lists.",
+  "notesHe": "סימון תשלום כשולם ישירות ממסך 'קרובים'. המדריך מסביר את ההחלקה ברשימות."
 }
