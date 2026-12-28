@@ -1,9 +1,9 @@
 {
-  "version": "4.79.0",
-  "versionCode": 111,
-  "apk": "TheVault-4.79.0.apk",
+  "version": "4.80.0",
+  "versionCode": 112,
+  "apk": "TheVault-4.80.0.apk",
   "size": 56642138,
-  "sha256": "ccba86f9c665349dc450bf65d632946c3d4499f3443214a9ae3b782aa483790d",
-  "notes": "Smart folders: items with the extra lock now match a folder's words by their title only (as in search), so a folder can't hint at what's written inside them.",
-  "notesHe": "תיקיות חכמות: פריטים עם נעילה נוספת מותאמים עכשיו למילים של תיקייה רק לפי הכותרת (כמו בחיפוש), כך שתיקייה לא יכולה לרמוז על מה שכתוב בתוכם."
+  "sha256": "379331341c57b048bfc6e7fd419a749ff8757fabd64274ea532c6b1910fa583c",
+  "notes": "Birthdays kept on both calendars: when the Hebrew date falls in the next year (e.g. a December birthday whose Hebrew date is in January), the age shown is now correct instead of one year too many.",
+  "notesHe": "ימי הולדת לפי שני הלוחות: כשהתאריך העברי נופל בשנה הבאה (למשל יום הולדת בדצמבר שהתאריך העברי שלו בינואר), הגיל שמוצג נכון עכשיו ולא גדול בשנה."
 }
