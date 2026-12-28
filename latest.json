@@ -1,9 +1,9 @@
 {
-  "version": "4.74.0",
-  "versionCode": 106,
-  "apk": "TheVault-4.74.0.apk",
+  "version": "4.75.0",
+  "versionCode": 107,
+  "apk": "TheVault-4.75.0.apk",
   "size": 56641462,
-  "sha256": "b8c2e45631d2a51ca46cc6bc6838dfc15449752e58135c64941f55a380b30248",
-  "notes": "Medications: a dose marked on both your phone and your watch (or changed from Skipped to Taken) now counts once, so pills left, the refill reminder and the 'doses taken' figure are right. Bank alerts: when the same charge arrives as an SMS and as a bank-app notification, it's kept once even if the shop name is written differently.",
-  "notesHe": "תרופות: מנה שסומנה גם בטלפון וגם בשעון (או ששונתה מ'דילגתי' ל'לקחתי') נספרת עכשיו פעם אחת, כך שמספר הכדורים שנשארו, תזכורת המילוי ונתון 'מנות שנלקחו' נכונים. התראות בנק: כשאותו חיוב מגיע גם ב-SMS וגם בהתראה מאפליקציית הבנק, הוא נשמר פעם אחת גם אם שם העסק כתוב אחרת."
+  "sha256": "6080feeb8e6fa6a1f88717449c5db0347f174adde3a2a1515f0c2a3f12748e39",
+  "notes": "Passkeys: signing in with a passkey of a login that has the extra lock now asks for your fingerprint (or screen lock) even when The Vault is already open, just like autofill does. New passkeys are saved to the login you use, not an archived copy.",
+  "notesHe": "מפתחות גישה: כניסה עם מפתח גישה של פרטי התחברות עם נעילה נוספת מבקשת עכשיו טביעת אצבע (או נעילת מסך) גם כשהכספת כבר פתוחה, בדיוק כמו המילוי האוטומטי. מפתחות גישה חדשים נשמרים בפרטי ההתחברות שבשימוש, לא בעותק בארכיון."
 }
