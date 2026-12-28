@@ -1,9 +1,9 @@
 {
-  "version": "4.61.0",
-  "versionCode": 93,
-  "apk": "TheVault-4.61.0.apk",
+  "version": "4.62.0",
+  "versionCode": 94,
+  "apk": "TheVault-4.62.0.apk",
   "size": 56641222,
-  "sha256": "ac63fad0721d07818867b077ba5d3aec02832136893bbdf7d7d62b7c10245c80",
-  "notes": "Budgets: the suggested monthly amount (your average) only counts months that have transactions, so with a short history it's no longer too low.",
-  "notesHe": "תקציבים: הסכום החודשי המוצע (הממוצע שלכם) סופר רק חודשים שיש בהם תנועות, כך שעם היסטוריה קצרה הוא כבר לא נמוך מדי."
+  "sha256": "53d16b2facea4566380574e90ce66e521308b328a7fcca33320805b188316828",
+  "notes": "Wallet: store-card numbers with a product barcode (EAN-13, UPC-A, EAN-8) are grouped the way they're printed under the barcode, on the card and on the full-screen barcode, so they're easy to read out at the checkout.",
+  "notesHe": "ארנק: מספרי כרטיסים עם ברקוד מוצר (EAN-13,‏ UPC-A,‏ EAN-8) מקובצים כמו שהם מודפסים מתחת לברקוד, על הכרטיס ובברקוד במסך מלא, כך שקל להקריא אותם בקופה."
 }
