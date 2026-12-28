@@ -1,9 +1,9 @@
 {
-  "version": "4.29.0",
-  "versionCode": 61,
-  "apk": "TheVault-4.29.0.apk",
-  "size": 56582210,
-  "sha256": "a75c392bcc2043128a64acc75be622b1a22557da3d02d346548a67922616120f",
-  "notes": "Upcoming is now one timeline (Past due, Today, Tomorrow, Next 7 days, Next 30 days, Later) with reminders and dates together. Fields open the right keyboard for numbers, phones and emails.",
-  "notesHe": "מסך 'קרובים' הוא עכשיו ציר זמן אחד (עבר המועד, היום, מחר, 7 ימים, 30 יום, בהמשך) עם תזכורות ותאריכים יחד. שדות פותחים את המקלדת המתאימה למספרים, טלפונים ומיילים."
+  "version": "4.30.0",
+  "versionCode": 62,
+  "apk": "TheVault-4.30.0.apk",
+  "size": 56582606,
+  "sha256": "d6c05364ffcbc3b61a36cfa712952a53f2779f7544cd476e2e6e598094e13f1f",
+  "notes": "Extra protection: after 5 wrong master password or recovery key tries, The Vault makes you wait (30 seconds, growing up to 15 minutes), with a countdown.",
+  "notesHe": "הגנה נוספת: אחרי 5 ניסיונות שגויים של סיסמת המאסטר או מפתח השחזור, הכספת מחייבת להמתין (30 שניות, עד 15 דקות), עם ספירה לאחור."
 }
