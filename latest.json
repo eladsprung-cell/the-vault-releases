@@ -1,9 +1,9 @@
 {
-  "version": "4.94.0",
-  "versionCode": 126,
-  "apk": "TheVault-4.94.0.apk",
+  "version": "4.95.0",
+  "versionCode": 127,
+  "apk": "TheVault-4.95.0.apk",
   "size": 56661674,
-  "sha256": "6b4db1219e73b728dc34ff239e059b79a3f06788fbcf06d447eb920b8a988958",
-  "notes": "Hebrew: the previous/next arrows on month, year and page switchers now point the right way. Spending by store: the same store written in different capital letters or spacing is now counted as one store (also in Year in review).",
-  "notesHe": "עברית: החצים הקודם/הבא במעבר בין חודשים, שנים ועמודים מצביעים עכשיו לכיוון הנכון. הוצאות לפי חנות: אותה חנות שנכתבה באותיות גדולות/קטנות או ברווחים שונים נספרת עכשיו כחנות אחת (גם בסיכום השנה)."
+  "sha256": "17399a80f8e0a86f384590eea3534ab12f07e912e1cb9788240926668593350f",
+  "notes": "Spending by store: branches of the same chain (e.g. different branch numbers) are counted as one store, shown without the number. Pension & savings: archived accounts and unreviewed inbox items are no longer added to your total (a closed fund isn't counted twice).",
+  "notesHe": "הוצאות לפי חנות: סניפים של אותה רשת (למשל מספרי סניף שונים) נספרים כחנות אחת, ומוצגים בלי המספר. פנסיה וחיסכון: חשבונות בארכיון ופריטים שעוד לא נבדקו בתיבת הדואר כבר לא נכנסים לסך הכל (קרן שנסגרה לא נספרת פעמיים)."
 }
