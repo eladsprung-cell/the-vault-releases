@@ -1,9 +1,9 @@
 {
-  "version": "4.83.0",
-  "versionCode": 115,
-  "apk": "TheVault-4.83.0.apk",
+  "version": "4.84.0",
+  "versionCode": 116,
+  "apk": "TheVault-4.84.0.apk",
   "size": 56642430,
-  "sha256": "b0452ad42e057b690ae9c1c992091d4707e6abfe7f9cfb5ac5b56aa03f621675",
-  "notes": "Importing from Google Keep or a folder: labels now join the tags you already have even if spelled with different capital letters ('work' goes into your 'Work' tag), instead of making a second tag.",
-  "notesHe": "ייבוא מ-Google Keep או מתיקייה: תוויות מצטרפות עכשיו לתגיות שכבר יש לך גם אם האותיות הגדולות שונות ('work' נכנס לתגית 'Work' שלך), במקום ליצור תגית שנייה."
+  "sha256": "7193e99a9731ef4a903db003d72bad7f8f7d32f5542e2e7455e841c697deb0e7",
+  "notes": "Tags: a tag you type, one from merging duplicates, or one suggested by AI now uses the spelling of the tag you already have ('work' becomes your 'Work'). The tag list in search no longer shows the same tag twice.",
+  "notesHe": "תגיות: תגית שמקלידים, תגית ממיזוג כפילויות או תגית שה-AI מציע משתמשות עכשיו בכתיב של התגית שכבר קיימת ('work' הופכת ל-'Work' שלך). רשימת התגיות בחיפוש כבר לא מציגה את אותה תגית פעמיים."
 }
