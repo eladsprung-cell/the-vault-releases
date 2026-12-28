@@ -1,9 +1,9 @@
 {
-  "version": "4.65.0",
-  "versionCode": 97,
-  "apk": "TheVault-4.65.0.apk",
+  "version": "4.66.0",
+  "versionCode": 98,
+  "apk": "TheVault-4.66.0.apk",
   "size": 56641350,
-  "sha256": "b891910e6651bfdef22413473f2cb07f4756d9c35b47ee0a816a4c933b8b2a4c",
-  "notes": "Google Keep import: notes you had archived in Keep now arrive archived (instead of filling 'To sort'), and web links attached to a note are kept in its text.",
-  "notesHe": "ייבוא מ-Google Keep: פתקים שהיו בארכיון ב-Keep מגיעים עכשיו לארכיון (במקום למלא את 'למיון'), וקישורים שצורפו לפתק נשמרים בטקסט שלו."
+  "sha256": "aaef587d9d4d39d8bb569185e5f7cf1352e84769ceb17cf85780a6d202e5f6ca",
+  "notes": "Importing many photos or a folder: each item is dated when the photo was taken (or when the file was last changed), not the day you imported it, so the timeline and 'On this day' show them at the right time.",
+  "notesHe": "ייבוא הרבה תמונות או תיקייה: כל פריט מתוארך לפי מתי שהתמונה צולמה (או מתי שהקובץ שונה לאחרונה), ולא לפי יום הייבוא, כך שציר הזמן ו'ביום הזה' מציגים אותם בזמן הנכון."
 }
