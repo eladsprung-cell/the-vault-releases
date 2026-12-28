@@ -1,9 +1,9 @@
 {
-  "version": "4.42.0",
-  "versionCode": 74,
-  "apk": "TheVault-4.42.0.apk",
+  "version": "4.43.0",
+  "versionCode": 75,
+  "apk": "TheVault-4.43.0.apk",
   "size": 56624450,
-  "sha256": "08de9207fa34dd0326f2f09f2615459bd334536df0f289fe133f09da709240ad",
-  "notes": "New: Archive. Put away items you keep but no longer use (an old passport, a closed account): they stay in search, but leave your lists and send no reminders. Item ⋮ → Archive.",
-  "notesHe": "חדש: ארכיון. אפשר להעביר לארכיון פריטים ששומרים אבל כבר לא משתמשים בהם (דרכון ישן, חשבון שנסגר): הם נשארים בחיפוש, אבל יוצאים מהרשימות ולא שולחים תזכורות. בפריט: ⋮ ← העברה לארכיון."
+  "sha256": "6817febb0259d62f7596bcc4635d18623ea29163d7f0e6d1447fd7410fb42556",
+  "notes": "Fixes: amounts always show ₪ (not ILS), which also fixes jumbled lines in Hebrew on the home contents screen. Summary panels on Passwords, Growth and Home contents now span the full width.",
+  "notesHe": "תיקונים: סכומים מוצגים תמיד עם ₪ (ולא ILS), מה שמתקן גם שורות מבולגנות בעברית במסך מלאי הבית. לוחות הסיכום במסכי סיסמאות, עקומות גדילה ומלאי הבית ברוחב מלא."
 }
