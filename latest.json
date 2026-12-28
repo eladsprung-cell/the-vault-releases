@@ -1,9 +1,9 @@
 {
-  "version": "4.60.0",
-  "versionCode": 92,
-  "apk": "TheVault-4.60.0.apk",
+  "version": "4.61.0",
+  "versionCode": 93,
+  "apk": "TheVault-4.61.0.apk",
   "size": 56641222,
-  "sha256": "ffa0d07631d69a4e4a6826e8c0ae399b223d705d101f4e46b3523d581df939dd",
-  "notes": "Spending charts: while the month (or year) is still going, it's compared with the same days of the previous one, instead of a whole month — so on the 5th you no longer see a misleading '-85% vs last month'.",
-  "notesHe": "גרפי הוצאות: כל עוד החודש (או השנה) עדיין לא נגמר, ההשוואה היא לאותם ימים בתקופה הקודמת ולא לחודש שלם, כך שב-5 לחודש לא תראו יותר '‎-85% לעומת החודש הקודם' מטעה."
+  "sha256": "ac63fad0721d07818867b077ba5d3aec02832136893bbdf7d7d62b7c10245c80",
+  "notes": "Budgets: the suggested monthly amount (your average) only counts months that have transactions, so with a short history it's no longer too low.",
+  "notesHe": "תקציבים: הסכום החודשי המוצע (הממוצע שלכם) סופר רק חודשים שיש בהם תנועות, כך שעם היסטוריה קצרה הוא כבר לא נמוך מדי."
 }
