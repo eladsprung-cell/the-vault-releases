@@ -1,9 +1,9 @@
 {
-  "version": "4.30.0",
-  "versionCode": 62,
-  "apk": "TheVault-4.30.0.apk",
-  "size": 56582606,
-  "sha256": "d6c05364ffcbc3b61a36cfa712952a53f2779f7544cd476e2e6e598094e13f1f",
-  "notes": "Extra protection: after 5 wrong master password or recovery key tries, The Vault makes you wait (30 seconds, growing up to 15 minutes), with a countdown.",
-  "notesHe": "הגנה נוספת: אחרי 5 ניסיונות שגויים של סיסמת המאסטר או מפתח השחזור, הכספת מחייבת להמתין (30 שניות, עד 15 דקות), עם ספירה לאחור."
+  "version": "4.31.0",
+  "versionCode": 63,
+  "apk": "TheVault-4.31.0.apk",
+  "size": 56598990,
+  "sha256": "7940d6657d64d82c77933f38a10d282e3998382a921738ccbca785e92a4d1f7c",
+  "notes": "The Upcoming tab shows a small number when something is due today or a payment is past due.",
+  "notesHe": "בלשונית 'קרובים' מופיע מספר קטן כשמשהו מגיע היום או כשתשלום עבר את המועד."
 }
