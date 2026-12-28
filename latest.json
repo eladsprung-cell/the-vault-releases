@@ -1,9 +1,9 @@
 {
-  "version": "4.28.0",
-  "versionCode": 60,
-  "apk": "TheVault-4.28.0.apk",
-  "size": 56581838,
-  "sha256": "25b1c0c360072d45df3c4788d7ba7f8a2e852abdf4d588e4e134912a05ec16df",
-  "notes": "Quick expiry picks (in 1, 5 or 10 years) when adding a document. Long card and IBAN numbers are shown in groups of 4, easier to read.",
-  "notesHe": "בחירה מהירה של תוקף (בעוד שנה, 5 או 10 שנים) בהוספת מסמך. מספרי כרטיס ו-IBAN ארוכים מוצגים בקבוצות של 4, קל יותר לקרוא."
+  "version": "4.29.0",
+  "versionCode": 61,
+  "apk": "TheVault-4.29.0.apk",
+  "size": 56582210,
+  "sha256": "a75c392bcc2043128a64acc75be622b1a22557da3d02d346548a67922616120f",
+  "notes": "Upcoming is now one timeline (Past due, Today, Tomorrow, Next 7 days, Next 30 days, Later) with reminders and dates together. Fields open the right keyboard for numbers, phones and emails.",
+  "notesHe": "מסך 'קרובים' הוא עכשיו ציר זמן אחד (עבר המועד, היום, מחר, 7 ימים, 30 יום, בהמשך) עם תזכורות ותאריכים יחד. שדות פותחים את המקלדת המתאימה למספרים, טלפונים ומיילים."
 }
