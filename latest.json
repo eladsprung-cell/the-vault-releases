@@ -1,9 +1,9 @@
 {
-  "version": "4.40.0",
-  "versionCode": 72,
-  "apk": "TheVault-4.40.0.apk",
-  "size": 56620862,
-  "sha256": "da2ac49a0975b77b17921b62eacdd7368d0e83e3731bd7bdb8c9e326768b4cad",
-  "notes": "Search can be narrowed to one category. In the editor, custom fields can be moved up and down, and tapping a file lets you rename it.",
-  "notesHe": "אפשר לצמצם חיפוש לקטגוריה אחת. בעריכה אפשר להזיז שדות למעלה ולמטה, ולחיצה על קובץ מאפשרת לשנות את שמו."
+  "version": "4.41.0",
+  "versionCode": 73,
+  "apk": "TheVault-4.41.0.apk",
+  "size": 56622050,
+  "sha256": "72a3de8b5b148ea1d7370d6f25fb0b2c388025cf7d7d0b86aeb8dcf7f4e3efff",
+  "notes": "New in Settings: Lock when not touched. The vault locks itself if it stays open on the screen and nobody touches it for 2, 5 or 10 minutes (off unless you turn it on).",
+  "notesHe": "חדש בהגדרות: נעילה כשלא נוגעים. הכספת ננעלת מעצמה אם היא נשארת פתוחה על המסך ואף אחד לא נוגע בה 2, 5 או 10 דקות (כבוי עד שמפעילים)."
 }
