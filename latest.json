@@ -1,9 +1,9 @@
 {
-  "version": "4.89.0",
-  "versionCode": 121,
-  "apk": "TheVault-4.89.0.apk",
+  "version": "4.90.0",
+  "versionCode": 122,
+  "apk": "TheVault-4.90.0.apk",
   "size": 56661674,
-  "sha256": "9106b1305e1671971b152f7b674b6255c7aab399d3da0b8568b1da79d1944078",
-  "notes": "Vault stats: the number of reminders now counts only items that actually remind you (archived and not-yet-sorted items are left out).",
-  "notesHe": "נתוני הכספת: מספר התזכורות סופר עכשיו רק פריטים שבאמת מזכירים לך (פריטים בארכיון ופריטים שעוד לא מוינו לא נספרים)."
+  "sha256": "1673011e7444666c74552ae6910ab66730d51eae9671d6c1090a8e1f012ec132",
+  "notes": "Debts and savings goals: amounts are now counted to the agora/cent, so payments that add up to the full amount close the debt, and deposits that add up to the target reach the goal (no tiny leftover keeping them open).",
+  "notesHe": "חובות ויעדי חיסכון: הסכומים נספרים עכשיו עד האגורה, כך שתשלומים שמסתכמים בסכום המלא סוגרים את החוב, והפקדות שמגיעות ליעד משלימות אותו (בלי שארית זעירה שמשאירה אותם פתוחים)."
 }
