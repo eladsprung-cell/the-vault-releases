@@ -1,9 +1,9 @@
 {
-  "version": "4.62.0",
-  "versionCode": 94,
-  "apk": "TheVault-4.62.0.apk",
-  "size": 56641222,
-  "sha256": "53d16b2facea4566380574e90ce66e521308b328a7fcca33320805b188316828",
-  "notes": "Wallet: store-card numbers with a product barcode (EAN-13, UPC-A, EAN-8) are grouped the way they're printed under the barcode, on the card and on the full-screen barcode, so they're easy to read out at the checkout.",
-  "notesHe": "ארנק: מספרי כרטיסים עם ברקוד מוצר (EAN-13,‏ UPC-A,‏ EAN-8) מקובצים כמו שהם מודפסים מתחת לברקוד, על הכרטיס ובברקוד במסך מלא, כך שקל להקריא אותם בקופה."
+  "version": "4.63.0",
+  "versionCode": 95,
+  "apk": "TheVault-4.63.0.apk",
+  "size": 56641350,
+  "sha256": "e2091839739ae29bf10910bfc336fc4860715c6dee406022943aeba09c4fc0c2",
+  "notes": "Contacts: a phone number now matches however it's written (+972-2-…, 00972…, 02-…), so importing contacts doesn't add someone you already have. The duplicate finder also points out two contacts with the same phone number.",
+  "notesHe": "אנשי קשר: מספר טלפון מזוהה עכשיו בכל צורת כתיבה (‎+972-2-…,‏ 00972…,‏ 02-…), כך שייבוא אנשי קשר לא מוסיף מישהו שכבר קיים. מאתר הכפילויות מציג גם שני אנשי קשר עם אותו מספר טלפון."
 }
