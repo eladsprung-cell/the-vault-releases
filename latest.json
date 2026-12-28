@@ -1,9 +1,9 @@
 {
-  "version": "4.82.0",
-  "versionCode": 114,
-  "apk": "TheVault-4.82.0.apk",
+  "version": "4.83.0",
+  "versionCode": 115,
+  "apk": "TheVault-4.83.0.apk",
   "size": 56642430,
-  "sha256": "8297d3a619ffbe088779ac233c419e85605c42f418bead6d827c622967d04f63",
-  "notes": "Duplicate finder: an archived old version (e.g. your expired passport kept after renewing it) is no longer suggested as a copy of the current item.",
-  "notesHe": "מאתר הכפילויות: גרסה ישנה בארכיון (למשל דרכון שפג תוקפו ונשמר אחרי החידוש) כבר לא מוצעת ככפילות של הפריט הנוכחי."
+  "sha256": "b0452ad42e057b690ae9c1c992091d4707e6abfe7f9cfb5ac5b56aa03f621675",
+  "notes": "Importing from Google Keep or a folder: labels now join the tags you already have even if spelled with different capital letters ('work' goes into your 'Work' tag), instead of making a second tag.",
+  "notesHe": "ייבוא מ-Google Keep או מתיקייה: תוויות מצטרפות עכשיו לתגיות שכבר יש לך גם אם האותיות הגדולות שונות ('work' נכנס לתגית 'Work' שלך), במקום ליצור תגית שנייה."
 }
