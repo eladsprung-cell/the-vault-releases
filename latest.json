@@ -1,9 +1,9 @@
 {
-  "version": "4.64.0",
-  "versionCode": 96,
-  "apk": "TheVault-4.64.0.apk",
+  "version": "4.65.0",
+  "versionCode": 97,
+  "apk": "TheVault-4.65.0.apk",
   "size": 56641350,
-  "sha256": "21a20b049fac8a48c264536989f8e594b4bc8bb9f6e407ba933fd449baa619d4",
-  "notes": "Phone numbers: bank text messages from a sender written as 00972… are recognized, and the WhatsApp button works for numbers saved like '+972 054…'.",
-  "notesHe": "מספרי טלפון: הודעות בנק משולח שכתוב ‎00972…‏ מזוהות, וכפתור הוואטסאפ עובד גם למספרים ששמורים כמו '‎+972 054…'."
+  "sha256": "b891910e6651bfdef22413473f2cb07f4756d9c35b47ee0a816a4c933b8b2a4c",
+  "notes": "Google Keep import: notes you had archived in Keep now arrive archived (instead of filling 'To sort'), and web links attached to a note are kept in its text.",
+  "notesHe": "ייבוא מ-Google Keep: פתקים שהיו בארכיון ב-Keep מגיעים עכשיו לארכיון (במקום למלא את 'למיון'), וקישורים שצורפו לפתק נשמרים בטקסט שלו."
 }
