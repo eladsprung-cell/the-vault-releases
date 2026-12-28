@@ -1,9 +1,9 @@
 {
-  "version": "4.41.0",
-  "versionCode": 73,
-  "apk": "TheVault-4.41.0.apk",
-  "size": 56622050,
-  "sha256": "72a3de8b5b148ea1d7370d6f25fb0b2c388025cf7d7d0b86aeb8dcf7f4e3efff",
-  "notes": "New in Settings: Lock when not touched. The vault locks itself if it stays open on the screen and nobody touches it for 2, 5 or 10 minutes (off unless you turn it on).",
-  "notesHe": "חדש בהגדרות: נעילה כשלא נוגעים. הכספת ננעלת מעצמה אם היא נשארת פתוחה על המסך ואף אחד לא נוגע בה 2, 5 או 10 דקות (כבוי עד שמפעילים)."
+  "version": "4.42.0",
+  "versionCode": 74,
+  "apk": "TheVault-4.42.0.apk",
+  "size": 56624450,
+  "sha256": "08de9207fa34dd0326f2f09f2615459bd334536df0f289fe133f09da709240ad",
+  "notes": "New: Archive. Put away items you keep but no longer use (an old passport, a closed account): they stay in search, but leave your lists and send no reminders. Item ⋮ → Archive.",
+  "notesHe": "חדש: ארכיון. אפשר להעביר לארכיון פריטים ששומרים אבל כבר לא משתמשים בהם (דרכון ישן, חשבון שנסגר): הם נשארים בחיפוש, אבל יוצאים מהרשימות ולא שולחים תזכורות. בפריט: ⋮ ← העברה לארכיון."
 }
