@@ -1,9 +1,9 @@
 {
-  "version": "4.66.0",
-  "versionCode": 98,
-  "apk": "TheVault-4.66.0.apk",
-  "size": 56641350,
-  "sha256": "aaef587d9d4d39d8bb569185e5f7cf1352e84769ceb17cf85780a6d202e5f6ca",
-  "notes": "Importing many photos or a folder: each item is dated when the photo was taken (or when the file was last changed), not the day you imported it, so the timeline and 'On this day' show them at the right time.",
-  "notesHe": "ייבוא הרבה תמונות או תיקייה: כל פריט מתוארך לפי מתי שהתמונה צולמה (או מתי שהקובץ שונה לאחרונה), ולא לפי יום הייבוא, כך שציר הזמן ו'ביום הזה' מציגים אותם בזמן הנכון."
+  "version": "4.67.0",
+  "versionCode": 99,
+  "apk": "TheVault-4.67.0.apk",
+  "size": 56641354,
+  "sha256": "59828d324b412d7e82b458752c8ce721b483e6f3b08f9aff9c65315c66550869",
+  "notes": "Note checklists: ticking an indented (sub-)item keeps it indented, and checklists pasted from other apps as '- [ ] item' now work as tick boxes.",
+  "notesHe": "רשימות סימון בהערות: סימון פריט מוזח (תת-פריט) שומר על ההזחה שלו, ורשימות שהודבקו מאפליקציות אחרות בצורה '- [ ] פריט' עובדות עכשיו כתיבות סימון."
 }
