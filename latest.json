@@ -1,9 +1,9 @@
 {
-  "version": "4.71.0",
-  "versionCode": 103,
-  "apk": "TheVault-4.71.0.apk",
+  "version": "4.72.0",
+  "versionCode": 104,
+  "apk": "TheVault-4.72.0.apk",
   "size": 56641462,
-  "sha256": "8cc212350d7119930d13d558bd1d86e996ad2b765d05c5485dca560d789f0a48",
-  "notes": "Travel mode: the home-screen widget and your watch drop hidden items the moment you turn it on (before, it could take a moment, and leaving the app right away could leave them showing). Upcoming now opens on the person you're looking at, so it matches Home's 'Next 30 days' (tap 'Everyone' to see all). The budget alert follows your lock-screen privacy setting.",
-  "notesHe": "מצב נסיעה: הווידג'ט במסך הבית והשעון מסירים פריטים מוסתרים ברגע שמפעילים אותו (קודם זה יכול היה לקחת רגע, ויציאה מיידית מהאפליקציה יכלה להשאיר אותם מוצגים). 'קרוב' נפתח עכשיו על האדם שאת/ה צופה בו, כך שהוא תואם את 'ב-30 הימים הקרובים' בבית (הקש/י 'כולם' כדי לראות הכל). התראת התקציב מכבדת את הגדרת הפרטיות של מסך הנעילה."
+  "sha256": "6f47d97dd41028c1f249c59749078b0a86ef12455260d8f267675f7bba1d24e9",
+  "notes": "Passwords: autofill suggests your current logins first (archived ones, like closed accounts, come last, and saving a new password updates the current login, not an archived copy). Password health in the checkup and on the passwords screen now counts the same logins: archived ones and logins without a password are left out, so an old closed account no longer marks a password as reused.",
+  "notesHe": "סיסמאות: המילוי האוטומטי מציע קודם את פרטי ההתחברות הנוכחיים (כאלה שבארכיון, כמו חשבונות סגורים, מופיעים אחרונים, ושמירת סיסמה חדשה מעדכנת את הנוכחי ולא עותק בארכיון). בריאות הסיסמאות בבדיקת הכספת ובמסך הסיסמאות סופרת עכשיו אותם פרטים: כאלה שבארכיון וכאלה בלי סיסמה לא נספרים, כך שחשבון ישן וסגור כבר לא מסמן סיסמה כחוזרת."
 }
