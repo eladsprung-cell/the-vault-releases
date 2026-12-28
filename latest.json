@@ -1,9 +1,9 @@
 {
-  "version": "4.73.0",
-  "versionCode": 105,
-  "apk": "TheVault-4.73.0.apk",
+  "version": "4.74.0",
+  "versionCode": 106,
+  "apk": "TheVault-4.74.0.apk",
   "size": 56641462,
-  "sha256": "1747b1dab78fc4bad4816ba6c11ae713338d0f01dbfa9bddd73b750364bab566",
-  "notes": "Home's 'Expiring soon' list now matches Upcoming and your alerts (items still in 'To sort' show there once you sort them). Vault checkup: the 'documents without an expiry date' list no longer includes archived documents, matching its score.",
-  "notesHe": "הרשימה 'פג תוקף בקרוב' בבית תואמת עכשיו את 'קרוב' ואת ההתראות (פריטים שעדיין ב'למיון' יופיעו שם אחרי שממיינים אותם). בדיקת הכספת: הרשימה 'מסמכים בלי תאריך תפוגה' כבר לא כוללת מסמכים בארכיון, בהתאם לציון."
+  "sha256": "b8c2e45631d2a51ca46cc6bc6838dfc15449752e58135c64941f55a380b30248",
+  "notes": "Medications: a dose marked on both your phone and your watch (or changed from Skipped to Taken) now counts once, so pills left, the refill reminder and the 'doses taken' figure are right. Bank alerts: when the same charge arrives as an SMS and as a bank-app notification, it's kept once even if the shop name is written differently.",
+  "notesHe": "תרופות: מנה שסומנה גם בטלפון וגם בשעון (או ששונתה מ'דילגתי' ל'לקחתי') נספרת עכשיו פעם אחת, כך שמספר הכדורים שנשארו, תזכורת המילוי ונתון 'מנות שנלקחו' נכונים. התראות בנק: כשאותו חיוב מגיע גם ב-SMS וגם בהתראה מאפליקציית הבנק, הוא נשמר פעם אחת גם אם שם העסק כתוב אחרת."
 }
