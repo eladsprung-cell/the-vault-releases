@@ -1,9 +1,9 @@
 {
-  "version": "4.96.0",
-  "versionCode": 128,
-  "apk": "TheVault-4.96.0.apk",
+  "version": "4.97.0",
+  "versionCode": 129,
+  "apk": "TheVault-4.97.0.apk",
   "size": 56661674,
-  "sha256": "3056d259a1a66c8eab27499a3c64b06f866c1c89ee77190c4233ac1dd8b151b5",
-  "notes": "Reserve duty: if two entries cover the same days (e.g. the call-up and the approval), each day is counted only once in your totals. Unreviewed inbox items are no longer added to the reserve-duty days and pay.",
-  "notesHe": "מילואים: אם שתי רשומות מכסות את אותם ימים (למשל הצו והאישור), כל יום נספר רק פעם אחת בסיכום. פריטים שעוד לא נבדקו בתיבת הדואר כבר לא נכנסים לימי המילואים ולתשלום."
+  "sha256": "f83aeedc6388bb344227fde8bd51ac8889ae6fd48fb26fba9b5c356f14a4c0df",
+  "notes": "Vacation and sick days: if your balance is set as of the end of a month (e.g. the 31st), the next month's days are now added on time, even in shorter months.",
+  "notesHe": "ימי חופשה ומחלה: אם היתרה הוגדרה נכון לסוף חודש (למשל ה-31), הימים של החודש הבא מתווספים עכשיו בזמן, גם בחודשים קצרים."
 }
