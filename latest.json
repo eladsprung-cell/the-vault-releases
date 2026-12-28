@@ -1,9 +1,9 @@
 {
-  "version": "4.35.0",
-  "versionCode": 67,
-  "apk": "TheVault-4.35.0.apk",
-  "size": 56600734,
-  "sha256": "f9f13298b4b4d7057db99a0bbe2ec16686453de77c779c2694981061a233c08c",
-  "notes": "Settings has a search button: type what you're looking for and jump straight to that setting.",
-  "notesHe": "בהגדרות יש כפתור חיפוש: מקלידים מה מחפשים וקופצים ישר להגדרה."
+  "version": "4.36.0",
+  "versionCode": 68,
+  "apk": "TheVault-4.36.0.apk",
+  "size": 56601498,
+  "sha256": "491a37a5a4e5dd86e54f1e25b21cfc86acb343269c4bd2c2cbcd1538d4b429e2",
+  "notes": "Reminders can also notify you earlier: 1 hour, 1 day or 1 week before. Guide and settings search now find words in any order and with Hebrew prefixes.",
+  "notesHe": "תזכורות יכולות להתריע גם מוקדם יותר: שעה, יום או שבוע לפני. החיפוש במדריך ובהגדרות מוצא מילים בכל סדר וגם עם תחיליות."
 }
