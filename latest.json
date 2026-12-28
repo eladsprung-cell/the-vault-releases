@@ -1,9 +1,9 @@
 {
-  "version": "4.52.0",
-  "versionCode": 84,
-  "apk": "TheVault-4.52.0.apk",
+  "version": "4.53.0",
+  "versionCode": 85,
+  "apk": "TheVault-4.53.0.apk",
   "size": 56640834,
-  "sha256": "e1cc0514e79e84f61b38f2a7290bdaf79b4457792c4a9eee284b1d2e5870983b",
-  "notes": "Better search order: an item whose title is exactly what you typed (or starts with it) comes first. Payment, debt, transaction and spending totals now say when amounts in another currency couldn't be converted yet, instead of silently leaving them out.",
-  "notesHe": "סדר חיפוש טוב יותר: פריט שהכותרת שלו בדיוק מה שהקלדתם (או מתחילה בזה) מופיע ראשון. סיכומי תשלומים, חובות, תנועות והוצאות מציינים עכשיו כשסכומים במטבע אחר עדיין לא הומרו, במקום להשמיט אותם בשקט."
+  "sha256": "4cd0c8aa4fe5ab91bfc93e8b5301cdc465f88b8ecfca668e723e6535eebb6e33",
+  "notes": "Fix: 'Next 30 days' on the Home screen now counts everything the Upcoming list shows (payments, expiry dates, renewals, important dates and reminders), not only reminders.",
+  "notesHe": "תיקון: 'ב-30 הימים הקרובים' במסך הבית סופר עכשיו את כל מה שמופיע ברשימת 'קרוב' (תשלומים, תאריכי תפוגה, חידושים, תאריכים חשובים ותזכורות), ולא רק תזכורות."
 }
