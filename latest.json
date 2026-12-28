@@ -1,9 +1,9 @@
 {
-  "version": "4.56.0",
-  "versionCode": 88,
-  "apk": "TheVault-4.56.0.apk",
+  "version": "4.57.0",
+  "versionCode": 89,
+  "apk": "TheVault-4.57.0.apk",
   "size": 56640834,
-  "sha256": "c5f5cb06ec8a5a61ea47d7f8f46067aa3890018e40ef782caa9c80ea9f78c682",
-  "notes": "Archived items now really go quiet: no payment, vaccine, debt or return-deadline alerts, and they're left out of the payments, debts, receipts, subscriptions, warranties, home bills, appliances and medication lists (still found by search). Those alerts also ring at the right hour on clock-change days.",
-  "notesHe": "פריטים בארכיון באמת שקטים עכשיו: אין התראות על תשלומים, חיסונים, חובות או מועד החזרה, והם לא מופיעים ברשימות התשלומים, החובות, הקבלות, המנויים, האחריות, חשבונות הבית, המכשירים והתרופות (עדיין נמצאים בחיפוש). ההתראות האלה גם מצלצלות בשעה הנכונה בימי שינוי שעון."
+  "sha256": "3ab4f5885dafe8d83f10f96fcc0bb80eb68a014259c1b8e493ff6f838193a217",
+  "notes": "Savings goals: the 'reached around' date now accounts for months without deposits and can no longer show a date that has already passed. Debt reminders ring at 10:00 on clock-change days too.",
+  "notesHe": "יעדי חיסכון: תאריך ההגעה המשוער מתחשב עכשיו בחודשים בלי הפקדות, ולא יכול יותר להציג תאריך שכבר עבר. תזכורות חוב מצלצלות ב-10:00 גם בימי שינוי שעון."
 }
