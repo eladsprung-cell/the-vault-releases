@@ -1,9 +1,9 @@
 {
-  "version": "4.54.0",
-  "versionCode": 86,
-  "apk": "TheVault-4.54.0.apk",
+  "version": "4.55.0",
+  "versionCode": 87,
+  "apk": "TheVault-4.55.0.apk",
   "size": 56640834,
-  "sha256": "8b5b971dac298ad34d40dbb6f28069390bfbd9f4eb8c14c365065d767a90efb5",
-  "notes": "Fix: items still waiting in 'To sort' no longer show their dates in Upcoming, the calendar, the home-screen widget or Google Calendar sync until you sort them.",
-  "notesHe": "תיקון: פריטים שעדיין ממתינים ב'למיון' לא מציגים יותר את התאריכים שלהם ב'קרוב', בלוח השנה, בווידג'ט או בסנכרון ליומן Google, עד שממיינים אותם."
+  "sha256": "1dee8fe354fd1f759d7cb9f4196116054e7c101f6c60b92bec31c90be3893dd6",
+  "notes": "Items still waiting in 'To sort' don't send notifications until you sort them (so a date misread from a scan can't wake you up). The Medications screen now leaves out archived medications, the same as the watch.",
+  "notesHe": "פריטים שעדיין ממתינים ב'למיון' לא שולחים התראות עד שממיינים אותם (כך שתאריך שנקרא לא נכון מסריקה לא יעיר אתכם). מסך התרופות לא מציג יותר תרופות בארכיון, בדיוק כמו בשעון."
 }
