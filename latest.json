@@ -1,9 +1,9 @@
 {
-  "version": "4.37.0",
-  "versionCode": 69,
-  "apk": "TheVault-4.37.0.apk",
-  "size": 56602814,
-  "sha256": "30deb387aefd67adedd2befea93718ccd0c2dbf133af3470aa24d07f2e8ab18a",
-  "notes": "New: check a backup file. The Vault opens it with your password and reads it all through, without changing anything, so you know the backup will work when you need it.",
-  "notesHe": "חדש: בדיקת קובץ גיבוי. הכספת פותחת אותו עם הסיסמה וקוראת את כולו, בלי לשנות שום דבר, כדי שתדעו שהגיבוי יעבוד כשתצטרכו אותו."
+  "version": "4.38.0",
+  "versionCode": 70,
+  "apk": "TheVault-4.38.0.apk",
+  "size": 56603798,
+  "sha256": "9dfb9b1f60fdf62c39a82a61d6e69e987a3ee14b0b20261fa276cb12887efd4c",
+  "notes": "The security checkup reminds you to test a backup every 6 months. Adding a photo or file that's already attached to an item no longer adds a second copy.",
+  "notesHe": "בדיקת האבטחה מזכירה לבדוק גיבוי כל חצי שנה. הוספת תמונה או קובץ שכבר מצורפים לפריט כבר לא יוצרת עותק שני."
 }
