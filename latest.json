@@ -1,9 +1,9 @@
 {
-  "version": "4.53.0",
-  "versionCode": 85,
-  "apk": "TheVault-4.53.0.apk",
+  "version": "4.54.0",
+  "versionCode": 86,
+  "apk": "TheVault-4.54.0.apk",
   "size": 56640834,
-  "sha256": "4cd0c8aa4fe5ab91bfc93e8b5301cdc465f88b8ecfca668e723e6535eebb6e33",
-  "notes": "Fix: 'Next 30 days' on the Home screen now counts everything the Upcoming list shows (payments, expiry dates, renewals, important dates and reminders), not only reminders.",
-  "notesHe": "תיקון: 'ב-30 הימים הקרובים' במסך הבית סופר עכשיו את כל מה שמופיע ברשימת 'קרוב' (תשלומים, תאריכי תפוגה, חידושים, תאריכים חשובים ותזכורות), ולא רק תזכורות."
+  "sha256": "8b5b971dac298ad34d40dbb6f28069390bfbd9f4eb8c14c365065d767a90efb5",
+  "notes": "Fix: items still waiting in 'To sort' no longer show their dates in Upcoming, the calendar, the home-screen widget or Google Calendar sync until you sort them.",
+  "notesHe": "תיקון: פריטים שעדיין ממתינים ב'למיון' לא מציגים יותר את התאריכים שלהם ב'קרוב', בלוח השנה, בווידג'ט או בסנכרון ליומן Google, עד שממיינים אותם."
 }
