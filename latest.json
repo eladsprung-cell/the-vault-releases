@@ -1,9 +1,9 @@
 {
-  "version": "4.58.0",
-  "versionCode": 90,
-  "apk": "TheVault-4.58.0.apk",
+  "version": "4.59.0",
+  "versionCode": 91,
+  "apk": "TheVault-4.59.0.apk",
   "size": 56640834,
-  "sha256": "f0596c5ee5eb607f01af6bd2fd135dfe74124ebed54a1672de72eec12725bc3e",
-  "notes": "Fix: the last day to return a purchase could show one day early when the return window crossed a clock change (e.g. bought in October with 30 days to return). It's now counted in calendar days.",
-  "notesHe": "תיקון: היום האחרון להחזרת מוצר יכול היה להופיע יום אחד מוקדם מדי כשתקופת ההחזרה עברה שינוי שעון (למשל קנייה באוקטובר עם 30 יום להחזרה). עכשיו זה נספר בימים קלנדריים."
+  "sha256": "6b95bca0d6526ef330071b8ba04e14c5846526318b9cb8f993ca143abfe4a534",
+  "notes": "Year in review is more accurate: the monthly average only counts months that have spending (so a year that started mid-way isn't shown as cheaper), the comparison with last year appears only when last year has as much history, and cancelled (archived) subscriptions are left out.",
+  "notesHe": "סיכום השנה מדויק יותר: הממוצע החודשי סופר רק חודשים שיש בהם הוצאות (כך ששנה שהתחילה באמצע לא נראית זולה יותר), ההשוואה לשנה שעברה מופיעה רק כשיש לה היסטוריה באותו היקף, ומנויים שבוטלו (בארכיון) לא נספרים."
 }
