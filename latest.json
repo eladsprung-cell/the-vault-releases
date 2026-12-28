@@ -1,9 +1,9 @@
 {
-  "version": "4.67.0",
-  "versionCode": 99,
-  "apk": "TheVault-4.67.0.apk",
-  "size": 56641354,
-  "sha256": "59828d324b412d7e82b458752c8ce721b483e6f3b08f9aff9c65315c66550869",
-  "notes": "Note checklists: ticking an indented (sub-)item keeps it indented, and checklists pasted from other apps as '- [ ] item' now work as tick boxes.",
-  "notesHe": "רשימות סימון בהערות: סימון פריט מוזח (תת-פריט) שומר על ההזחה שלו, ורשימות שהודבקו מאפליקציות אחרות בצורה '- [ ] פריט' עובדות עכשיו כתיבות סימון."
+  "version": "4.68.0",
+  "versionCode": 100,
+  "apk": "TheVault-4.68.0.apk",
+  "size": 56641350,
+  "sha256": "856ecd1bce09551429f9e3f6fda3cacc17b8223c4bc596e5dfadda4b696260b5",
+  "notes": "Privacy fix: when you remove a file from an item (for example the original after keeping a redacted copy), the text The Vault had read from it is removed too, so it can no longer be found by search. Also: files shared from apps that don't say what they are (e.g. some messaging apps) are now recognized by their name, so photos and PDFs open correctly.",
+  "notesHe": "תיקון פרטיות: כשמסירים קובץ מפריט (למשל את המקור אחרי ששומרים עותק מושחר), גם הטקסט שהכספת קראה ממנו נמחק, כך שאי אפשר יותר למצוא אותו בחיפוש. בנוסף: קבצים שמשתפים מאפליקציות שלא מציינות מה הם (למשל חלק מאפליקציות ההודעות) מזוהים עכשיו לפי השם, כך שתמונות ו-PDF נפתחים נכון."
 }
