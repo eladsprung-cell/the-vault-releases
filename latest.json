@@ -1,9 +1,9 @@
 {
-  "version": "4.76.0",
-  "versionCode": 108,
-  "apk": "TheVault-4.76.0.apk",
+  "version": "4.77.0",
+  "versionCode": 109,
+  "apk": "TheVault-4.77.0.apk",
   "size": 56641998,
-  "sha256": "f23ae0ab94209980102d1e16307296a4b24467bc0cc32a5d950c2eece754a720",
-  "notes": "Extra lock: the monthly health report, the medical history PDF and the doctor-visit prep sheet now leave out items that have the extra lock, unless you opened them (with your fingerprint) a moment ago. The health report tells you how many were left out.",
-  "notesHe": "נעילה נוספת: דוח הבריאות החודשי, ה-PDF של ההיסטוריה הרפואית ודף ההכנה לביקור אצל רופא לא כוללים עכשיו פריטים עם נעילה נוספת, אלא אם פתחת אותם (עם טביעת אצבע) לפני רגע. דוח הבריאות מציין כמה לא נכללו."
+  "sha256": "6127424c94b0797d221599eed2da4cf7324f9c5e5bded0f1a596c252bae2a954",
+  "notes": "Scanning a receipt into a warranty or receipt item: the date you pick from the scan becomes the purchase date (so the warranty end and return deadline count from the day you bought it, not the day you scanned it), and the store and total are filled in too.",
+  "notesHe": "סריקת קבלה לפריט אחריות או קבלה: התאריך שבוחרים מהסריקה הופך לתאריך הקנייה (כך שסוף האחריות והמועד האחרון להחזרה נספרים מיום הקנייה, ולא מיום הסריקה), וגם שם החנות והסכום מתמלאים."
 }
