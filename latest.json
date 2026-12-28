@@ -1,9 +1,9 @@
 {
-  "version": "4.70.0",
-  "versionCode": 102,
-  "apk": "TheVault-4.70.0.apk",
+  "version": "4.71.0",
+  "versionCode": 103,
+  "apk": "TheVault-4.71.0.apk",
   "size": 56641462,
-  "sha256": "f8f043f6e60ee59d2f818bf829bb0bed9aef87357da9ff5a299c9f25b71394ae",
-  "notes": "Trusted devices: the phone in your hand shows 'Active now', and refreshing it can no longer briefly mark it as never used (which could make your other phone take over uploading your shares). Vault checkup: the 'details may be out of date' list now matches its score (archived items and items in 'To sort' are left out of both).",
-  "notesHe": "מכשירים מהימנים: הטלפון שבידך מוצג כ'פעיל עכשיו', ורענון שלו כבר לא יכול לסמן אותו לרגע כאילו מעולם לא היה בשימוש (מה שיכול היה לגרום לטלפון השני שלך לקחת על עצמו את העלאת השיתופים). בדיקת הכספת: הרשימה 'פרטים שאולי לא מעודכנים' תואמת עכשיו את הציון (פריטים בארכיון ובלמיון לא נספרים בשניהם)."
+  "sha256": "8cc212350d7119930d13d558bd1d86e996ad2b765d05c5485dca560d789f0a48",
+  "notes": "Travel mode: the home-screen widget and your watch drop hidden items the moment you turn it on (before, it could take a moment, and leaving the app right away could leave them showing). Upcoming now opens on the person you're looking at, so it matches Home's 'Next 30 days' (tap 'Everyone' to see all). The budget alert follows your lock-screen privacy setting.",
+  "notesHe": "מצב נסיעה: הווידג'ט במסך הבית והשעון מסירים פריטים מוסתרים ברגע שמפעילים אותו (קודם זה יכול היה לקחת רגע, ויציאה מיידית מהאפליקציה יכלה להשאיר אותם מוצגים). 'קרוב' נפתח עכשיו על האדם שאת/ה צופה בו, כך שהוא תואם את 'ב-30 הימים הקרובים' בבית (הקש/י 'כולם' כדי לראות הכל). התראת התקציב מכבדת את הגדרת הפרטיות של מסך הנעילה."
 }
