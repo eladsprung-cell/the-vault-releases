@@ -1,9 +1,9 @@
 {
-  "version": "4.91.0",
-  "versionCode": 123,
-  "apk": "TheVault-4.91.0.apk",
+  "version": "4.92.0",
+  "versionCode": 124,
+  "apk": "TheVault-4.92.0.apk",
   "size": 56661674,
-  "sha256": "948c9bb5ad9f3b4bca48dfe49081fc71fc557ae3fe5cfd8ee5055ef0115f332a",
-  "notes": "Budgets: spending exactly your budget no longer counts as 'over budget' (no red bar or 'over budget' alert until you actually go past it).",
-  "notesHe": "תקציבים: הוצאה של בדיוק התקציב כבר לא נחשבת 'חריגה' (אין פס אדום או התראת חריגה עד שבאמת עוברים אותו)."
+  "sha256": "92f098fd0b7618fa2d3e91885501022937231d6f6d90e469e023bfbd6b86fb63",
+  "notes": "Loans: if you change a loan's payment day, the 'payments left' count now matches the list (payments marked on the old day no longer count as paid).",
+  "notesHe": "הלוואות: אם משנים את יום התשלום של הלוואה, מספר 'התשלומים שנותרו' תואם עכשיו לרשימה (תשלומים שסומנו ביום הישן כבר לא נספרים כמשולמים)."
 }
