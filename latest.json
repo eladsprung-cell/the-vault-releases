@@ -1,9 +1,9 @@
 {
-  "version": "4.93.0",
-  "versionCode": 125,
-  "apk": "TheVault-4.93.0.apk",
+  "version": "4.94.0",
+  "versionCode": 126,
+  "apk": "TheVault-4.94.0.apk",
   "size": 56661674,
-  "sha256": "c31d195f08473296977da4096fd4e54eff7ae6496e314f9a6ce84e96987a69f0",
-  "notes": "Bills and loans: when you change the payment day, payments you already marked as paid move to the new day with it (no need to mark them again). Money amounts that come out of currency conversion show cleanly (100 instead of 100.00).",
-  "notesHe": "חשבונות והלוואות: כשמשנים את יום התשלום, תשלומים שכבר סומנו כמשולמים עוברים איתו ליום החדש (אין צורך לסמן מחדש). סכומים שמגיעים מהמרת מטבע מוצגים נקי (100 במקום 100.00)."
+  "sha256": "6b4db1219e73b728dc34ff239e059b79a3f06788fbcf06d447eb920b8a988958",
+  "notes": "Hebrew: the previous/next arrows on month, year and page switchers now point the right way. Spending by store: the same store written in different capital letters or spacing is now counted as one store (also in Year in review).",
+  "notesHe": "עברית: החצים הקודם/הבא במעבר בין חודשים, שנים ועמודים מצביעים עכשיו לכיוון הנכון. הוצאות לפי חנות: אותה חנות שנכתבה באותיות גדולות/קטנות או ברווחים שונים נספרת עכשיו כחנות אחת (גם בסיכום השנה)."
 }
