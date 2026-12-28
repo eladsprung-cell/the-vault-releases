@@ -1,9 +1,9 @@
 {
-  "version": "4.95.0",
-  "versionCode": 127,
-  "apk": "TheVault-4.95.0.apk",
+  "version": "4.96.0",
+  "versionCode": 128,
+  "apk": "TheVault-4.96.0.apk",
   "size": 56661674,
-  "sha256": "17399a80f8e0a86f384590eea3534ab12f07e912e1cb9788240926668593350f",
-  "notes": "Spending by store: branches of the same chain (e.g. different branch numbers) are counted as one store, shown without the number. Pension & savings: archived accounts and unreviewed inbox items are no longer added to your total (a closed fund isn't counted twice).",
-  "notesHe": "הוצאות לפי חנות: סניפים של אותה רשת (למשל מספרי סניף שונים) נספרים כחנות אחת, ומוצגים בלי המספר. פנסיה וחיסכון: חשבונות בארכיון ופריטים שעוד לא נבדקו בתיבת הדואר כבר לא נכנסים לסך הכל (קרן שנסגרה לא נספרת פעמיים)."
+  "sha256": "3056d259a1a66c8eab27499a3c64b06f866c1c89ee77190c4233ac1dd8b151b5",
+  "notes": "Reserve duty: if two entries cover the same days (e.g. the call-up and the approval), each day is counted only once in your totals. Unreviewed inbox items are no longer added to the reserve-duty days and pay.",
+  "notesHe": "מילואים: אם שתי רשומות מכסות את אותם ימים (למשל הצו והאישור), כל יום נספר רק פעם אחת בסיכום. פריטים שעוד לא נבדקו בתיבת הדואר כבר לא נכנסים לימי המילואים ולתשלום."
 }
