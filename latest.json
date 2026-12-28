@@ -1,9 +1,9 @@
 {
-  "version": "4.57.0",
-  "versionCode": 89,
-  "apk": "TheVault-4.57.0.apk",
+  "version": "4.58.0",
+  "versionCode": 90,
+  "apk": "TheVault-4.58.0.apk",
   "size": 56640834,
-  "sha256": "3ab4f5885dafe8d83f10f96fcc0bb80eb68a014259c1b8e493ff6f838193a217",
-  "notes": "Savings goals: the 'reached around' date now accounts for months without deposits and can no longer show a date that has already passed. Debt reminders ring at 10:00 on clock-change days too.",
-  "notesHe": "יעדי חיסכון: תאריך ההגעה המשוער מתחשב עכשיו בחודשים בלי הפקדות, ולא יכול יותר להציג תאריך שכבר עבר. תזכורות חוב מצלצלות ב-10:00 גם בימי שינוי שעון."
+  "sha256": "f0596c5ee5eb607f01af6bd2fd135dfe74124ebed54a1672de72eec12725bc3e",
+  "notes": "Fix: the last day to return a purchase could show one day early when the return window crossed a clock change (e.g. bought in October with 30 days to return). It's now counted in calendar days.",
+  "notesHe": "תיקון: היום האחרון להחזרת מוצר יכול היה להופיע יום אחד מוקדם מדי כשתקופת ההחזרה עברה שינוי שעון (למשל קנייה באוקטובר עם 30 יום להחזרה). עכשיו זה נספר בימים קלנדריים."
 }
