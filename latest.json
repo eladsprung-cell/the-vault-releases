@@ -1,9 +1,9 @@
 {
-  "version": "4.48.0",
-  "versionCode": 80,
-  "apk": "TheVault-4.48.0.apk",
+  "version": "4.49.0",
+  "versionCode": 81,
+  "apk": "TheVault-4.49.0.apk",
   "size": 56624450,
-  "sha256": "4fa8c3f35cd7b5b88c2800be16777f8f47ca93e4b55c5c230487430d118b4e54",
-  "notes": "More accurate sorting: spending categories and auto-sort rules match whole words (Super-Pharm is now Health, not Groceries; a 'car' rule no longer catches 'card'), and subscriptions you stopped paying are no longer suggested.",
-  "notesHe": "מיון מדויק יותר: קטגוריות ההוצאות וכללי המיון מתאימים מילים שלמות (סופר-פארם עכשיו בבריאות ולא בסופר; כלל 'רכב' לא תופס מילים אחרות), ומנויים שהפסקתם לשלם כבר לא מוצעים."
+  "sha256": "eb731b0a50f831593e0f7b2be6952e7953b22311f70ae5e3b220da4fd358f32f",
+  "notes": "Fixes: bills shared from email read the right amount (not a date, VAT or subtotal line) and the right company; 'in N days' counts stay correct when the clock changes for summer/winter time.",
+  "notesHe": "תיקונים: חשבונות ששותפו ממייל מזהים את הסכום הנכון (לא תאריך, שורת מע\"מ או סכום ביניים) ואת החברה הנכונה; ספירת 'בעוד N ימים' נשארת נכונה במעבר שעון קיץ/חורף."
 }
