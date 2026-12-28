@@ -1,9 +1,9 @@
 {
-  "version": "4.69.0",
-  "versionCode": 101,
-  "apk": "TheVault-4.69.0.apk",
-  "size": 56641350,
-  "sha256": "914123e34c5acda6d99334b16f1919eb408317df9229445088658ebe1f038e2b",
-  "notes": "Emergency QR code: blood type, allergies and who to call now come first, so the small code on the printed wallet card keeps your emergency contacts even when your medications list is long.",
-  "notesHe": "קוד QR לחירום: סוג דם, אלרגיות ולמי להתקשר מופיעים עכשיו ראשונים, כך שהקוד הקטן בכרטיס המודפס שומר את אנשי הקשר לחירום גם כשרשימת התרופות ארוכה."
+  "version": "4.70.0",
+  "versionCode": 102,
+  "apk": "TheVault-4.70.0.apk",
+  "size": 56641462,
+  "sha256": "f8f043f6e60ee59d2f818bf829bb0bed9aef87357da9ff5a299c9f25b71394ae",
+  "notes": "Trusted devices: the phone in your hand shows 'Active now', and refreshing it can no longer briefly mark it as never used (which could make your other phone take over uploading your shares). Vault checkup: the 'details may be out of date' list now matches its score (archived items and items in 'To sort' are left out of both).",
+  "notesHe": "מכשירים מהימנים: הטלפון שבידך מוצג כ'פעיל עכשיו', ורענון שלו כבר לא יכול לסמן אותו לרגע כאילו מעולם לא היה בשימוש (מה שיכול היה לגרום לטלפון השני שלך לקחת על עצמו את העלאת השיתופים). בדיקת הכספת: הרשימה 'פרטים שאולי לא מעודכנים' תואמת עכשיו את הציון (פריטים בארכיון ובלמיון לא נספרים בשניהם)."
 }
