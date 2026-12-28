@@ -1,9 +1,9 @@
 {
-  "version": "4.77.0",
-  "versionCode": 109,
-  "apk": "TheVault-4.77.0.apk",
-  "size": 56641998,
-  "sha256": "6127424c94b0797d221599eed2da4cf7324f9c5e5bded0f1a596c252bae2a954",
-  "notes": "Scanning a receipt into a warranty or receipt item: the date you pick from the scan becomes the purchase date (so the warranty end and return deadline count from the day you bought it, not the day you scanned it), and the store and total are filled in too.",
-  "notesHe": "סריקת קבלה לפריט אחריות או קבלה: התאריך שבוחרים מהסריקה הופך לתאריך הקנייה (כך שסוף האחריות והמועד האחרון להחזרה נספרים מיום הקנייה, ולא מיום הסריקה), וגם שם החנות והסכום מתמלאים."
+  "version": "4.78.0",
+  "versionCode": 110,
+  "apk": "TheVault-4.78.0.apk",
+  "size": 56642138,
+  "sha256": "2a740517c1eab96f78ad60a0f5dca716f58b8f30c592ec52153a87ac9d32b4d5",
+  "notes": "Receipts: on the last day you can return something, the badge now says so clearly instead of '0 days left'.",
+  "notesHe": "קבלות: ביום האחרון שאפשר להחזיר מוצר, התגית אומרת זאת בבירור במקום '0 ימים נשארו'."
 }
