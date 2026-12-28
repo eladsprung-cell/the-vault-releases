@@ -1,9 +1,9 @@
 {
-  "version": "4.88.0",
-  "versionCode": 120,
-  "apk": "TheVault-4.88.0.apk",
+  "version": "4.89.0",
+  "versionCode": 121,
+  "apk": "TheVault-4.89.0.apk",
   "size": 56661674,
-  "sha256": "61d18c8a3d0991023d197e6e9c4a389fa136849b809abd2976342bc3794342ec",
-  "notes": "Health Connect: if you type in a reading that your device's app also sent to Health Connect (e.g. a blood-pressure monitor), it now shows once instead of twice.",
-  "notesHe": "Health Connect: אם מקלידים מדידה שגם האפליקציה של המכשיר שלחה ל-Health Connect (למשל מד לחץ דם), היא מופיעה עכשיו פעם אחת במקום פעמיים."
+  "sha256": "9106b1305e1671971b152f7b674b6255c7aab399d3da0b8568b1da79d1944078",
+  "notes": "Vault stats: the number of reminders now counts only items that actually remind you (archived and not-yet-sorted items are left out).",
+  "notesHe": "נתוני הכספת: מספר התזכורות סופר עכשיו רק פריטים שבאמת מזכירים לך (פריטים בארכיון ופריטים שעוד לא מוינו לא נספרים)."
 }
