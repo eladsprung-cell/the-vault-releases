@@ -1,9 +1,9 @@
 {
-  "version": "4.59.0",
-  "versionCode": 91,
-  "apk": "TheVault-4.59.0.apk",
-  "size": 56640834,
-  "sha256": "6b95bca0d6526ef330071b8ba04e14c5846526318b9cb8f993ca143abfe4a534",
-  "notes": "Year in review is more accurate: the monthly average only counts months that have spending (so a year that started mid-way isn't shown as cheaper), the comparison with last year appears only when last year has as much history, and cancelled (archived) subscriptions are left out.",
-  "notesHe": "סיכום השנה מדויק יותר: הממוצע החודשי סופר רק חודשים שיש בהם הוצאות (כך ששנה שהתחילה באמצע לא נראית זולה יותר), ההשוואה לשנה שעברה מופיעה רק כשיש לה היסטוריה באותו היקף, ומנויים שבוטלו (בארכיון) לא נספרים."
+  "version": "4.60.0",
+  "versionCode": 92,
+  "apk": "TheVault-4.60.0.apk",
+  "size": 56641222,
+  "sha256": "ffa0d07631d69a4e4a6826e8c0ae399b223d705d101f4e46b3523d581df939dd",
+  "notes": "Spending charts: while the month (or year) is still going, it's compared with the same days of the previous one, instead of a whole month — so on the 5th you no longer see a misleading '-85% vs last month'.",
+  "notesHe": "גרפי הוצאות: כל עוד החודש (או השנה) עדיין לא נגמר, ההשוואה היא לאותם ימים בתקופה הקודמת ולא לחודש שלם, כך שב-5 לחודש לא תראו יותר '‎-85% לעומת החודש הקודם' מטעה."
 }
