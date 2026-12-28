@@ -1,9 +1,9 @@
 {
-  "version": "4.26.0",
-  "versionCode": 58,
-  "apk": "TheVault-4.26.0.apk",
-  "size": 56580570,
-  "sha256": "449693c45a8c32a62f41005372131e6e0d39dd91a6af2279abc132bd6ca894c1",
-  "notes": "Search remembers your recent searches (encrypted on your phone only). New 'Copy as text' in an item's menu copies its visible details, without hidden fields.",
-  "notesHe": "החיפוש זוכר את החיפושים האחרונים שלכם (מוצפנים בטלפון בלבד). חדש בתפריט הפריט: 'העתקה כטקסט' מעתיקה את הפרטים הגלויים, בלי שדות מוסתרים."
+  "version": "4.27.0",
+  "versionCode": 59,
+  "apk": "TheVault-4.27.0.apk",
+  "size": 56581610,
+  "sha256": "f43c6fb72586fb36b508dd942893c86c8e04f31a97cee8fb212140fbe3c5245c",
+  "notes": "Items now show when they were added and last changed. The security checkup lists bank, insurance, doctor and contact details not updated in over 2 years.",
+  "notesHe": "פריטים מציגים עכשיו מתי נוספו ומתי עודכנו לאחרונה. בדיקת האבטחה מציגה פרטי בנק, ביטוח, רופאים ואנשי קשר שלא עודכנו יותר משנתיים."
 }
