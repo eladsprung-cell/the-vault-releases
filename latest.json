@@ -1,9 +1,9 @@
 {
-  "version": "4.45.0",
-  "versionCode": 77,
-  "apk": "TheVault-4.45.0.apk",
+  "version": "4.46.0",
+  "versionCode": 78,
+  "apk": "TheVault-4.46.0.apk",
   "size": 56624450,
-  "sha256": "4aa94c17b760f995f3c11dc6aded87cf7b96d258ce36aab1fb2804a0c6e8f325",
-  "notes": "Small fixes: contacts show the phone number first (never cut off), the doctor-visit sheet no longer lists a medication twice, and the Add buttons on the Home screen line up with their headings.",
-  "notesHe": "תיקונים קטנים: באנשי קשר מספר הטלפון מופיע ראשון (ולא נחתך), דף ההכנה לביקור רופא כבר לא מציג תרופה פעמיים, וכפתורי 'הוסף' במסך הבית מיושרים לכותרות."
+  "sha256": "a304b3f92fb07da027e778b1804ca1ef7746fdacc23d7f11582692f18d74861b",
+  "notes": "Fixes: card numbers no longer appear in reverse order in Hebrew, amounts show as 72.50 (not 72.5), weekday lists have commas, and 'Find duplicates' no longer flags items just because they're paid with the same card.",
+  "notesHe": "תיקונים: מספרי כרטיסים כבר לא מוצגים בסדר הפוך בעברית, סכומים מוצגים כ-72.50 (ולא 72.5), רשימות ימים מופרדות בפסיקים, ו'איתור כפילויות' כבר לא מסמן פריטים רק כי הם משולמים באותו כרטיס."
 }
