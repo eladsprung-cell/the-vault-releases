@@ -1,9 +1,9 @@
 {
-  "version": "4.38.0",
-  "versionCode": 70,
-  "apk": "TheVault-4.38.0.apk",
-  "size": 56603798,
-  "sha256": "9dfb9b1f60fdf62c39a82a61d6e69e987a3ee14b0b20261fa276cb12887efd4c",
-  "notes": "The security checkup reminds you to test a backup every 6 months. Adding a photo or file that's already attached to an item no longer adds a second copy.",
-  "notesHe": "בדיקת האבטחה מזכירה לבדוק גיבוי כל חצי שנה. הוספת תמונה או קובץ שכבר מצורפים לפריט כבר לא יוצרת עותק שני."
+  "version": "4.39.0",
+  "versionCode": 71,
+  "apk": "TheVault-4.39.0.apk",
+  "size": 56620470,
+  "sha256": "5f0570c88db8c0e09b0bb17e9749214c752e7958db569f958f982070ef77b792",
+  "notes": "Home shows the items you opened recently. Checklists show how much is done, and a removed line can be brought back with Undo.",
+  "notesHe": "מסך הבית מציג את הפריטים שפתחתם לאחרונה. ברשימות תיוג רואים כמה כבר בוצע, ושורה שהוסרה אפשר להחזיר עם 'ביטול'."
 }
