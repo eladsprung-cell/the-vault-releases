@@ -1,9 +1,9 @@
 {
-  "version": "4.51.0",
-  "versionCode": 83,
-  "apk": "TheVault-4.51.0.apk",
-  "size": 56624450,
-  "sha256": "43b7ed92049d96b44b98ad4ec909176b9d991d30da14a995193c08380041de9f",
-  "notes": "Fixes: scanned receipts pick the real total (not the subtotal, VAT, cash paid or change), and 'bills that went up' no longer flags a café or shop you visit often.",
-  "notesHe": "תיקונים: קבלות סרוקות מזהות את הסכום הסופי האמיתי (לא סכום ביניים, מע\"מ, מזומן ששולם או עודף), ו'חשבונות שעלו' כבר לא מסמן בית קפה או חנות שאתם מבקרים בהם הרבה."
+  "version": "4.52.0",
+  "versionCode": 84,
+  "apk": "TheVault-4.52.0.apk",
+  "size": 56640834,
+  "sha256": "e1cc0514e79e84f61b38f2a7290bdaf79b4457792c4a9eee284b1d2e5870983b",
+  "notes": "Better search order: an item whose title is exactly what you typed (or starts with it) comes first. Payment, debt, transaction and spending totals now say when amounts in another currency couldn't be converted yet, instead of silently leaving them out.",
+  "notesHe": "סדר חיפוש טוב יותר: פריט שהכותרת שלו בדיוק מה שהקלדתם (או מתחילה בזה) מופיע ראשון. סיכומי תשלומים, חובות, תנועות והוצאות מציינים עכשיו כשסכומים במטבע אחר עדיין לא הומרו, במקום להשמיט אותם בשקט."
 }
