@@ -1,9 +1,9 @@
 {
-  "version": "4.75.0",
-  "versionCode": 107,
-  "apk": "TheVault-4.75.0.apk",
-  "size": 56641462,
-  "sha256": "6080feeb8e6fa6a1f88717449c5db0347f174adde3a2a1515f0c2a3f12748e39",
-  "notes": "Passkeys: signing in with a passkey of a login that has the extra lock now asks for your fingerprint (or screen lock) even when The Vault is already open, just like autofill does. New passkeys are saved to the login you use, not an archived copy.",
-  "notesHe": "מפתחות גישה: כניסה עם מפתח גישה של פרטי התחברות עם נעילה נוספת מבקשת עכשיו טביעת אצבע (או נעילת מסך) גם כשהכספת כבר פתוחה, בדיוק כמו המילוי האוטומטי. מפתחות גישה חדשים נשמרים בפרטי ההתחברות שבשימוש, לא בעותק בארכיון."
+  "version": "4.76.0",
+  "versionCode": 108,
+  "apk": "TheVault-4.76.0.apk",
+  "size": 56641998,
+  "sha256": "f23ae0ab94209980102d1e16307296a4b24467bc0cc32a5d950c2eece754a720",
+  "notes": "Extra lock: the monthly health report, the medical history PDF and the doctor-visit prep sheet now leave out items that have the extra lock, unless you opened them (with your fingerprint) a moment ago. The health report tells you how many were left out.",
+  "notesHe": "נעילה נוספת: דוח הבריאות החודשי, ה-PDF של ההיסטוריה הרפואית ודף ההכנה לביקור אצל רופא לא כוללים עכשיו פריטים עם נעילה נוספת, אלא אם פתחת אותם (עם טביעת אצבע) לפני רגע. דוח הבריאות מציין כמה לא נכללו."
 }
