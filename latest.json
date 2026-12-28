@@ -1,9 +1,9 @@
 {
-  "version": "4.33.0",
-  "versionCode": 65,
-  "apk": "TheVault-4.33.0.apk",
-  "size": 56600346,
-  "sha256": "3b9890b62e1dbb5a3025a474a63e2aca4727a29ec9df887ef1481649fa4070b4",
-  "notes": "Mark a payment as paid right from the Upcoming screen. The guide explains swiping in lists.",
-  "notesHe": "סימון תשלום כשולם ישירות ממסך 'קרובים'. המדריך מסביר את ההחלקה ברשימות."
+  "version": "4.34.0",
+  "versionCode": 66,
+  "apk": "TheVault-4.34.0.apk",
+  "size": 56600614,
+  "sha256": "59ef5a5a9d04d9e3d7aff9dcdacbbcbb99ae684ae0c8a80ccd449749ee127e2a",
+  "notes": "Undo after marking a payment paid. When you add an item with the same title as one you already have, The Vault offers to open the existing one.",
+  "notesHe": "אפשר לבטל סימון תשלום כשולם. כשמוסיפים פריט עם אותה כותרת כמו פריט קיים, הכספת מציעה לפתוח את הקיים."
 }
