@@ -1,9 +1,9 @@
 {
-  "version": "4.44.0",
-  "versionCode": 76,
-  "apk": "TheVault-4.44.0.apk",
+  "version": "4.45.0",
+  "versionCode": 77,
+  "apk": "TheVault-4.45.0.apk",
   "size": 56624450,
-  "sha256": "da224ba01b48f9e2071e79ce3b972cb22d9d05077ad9d0e55b7c13f09e6f4c1e",
-  "notes": "Health charts (blood pressure, weight and others) now zoom to your values instead of starting at 0, so changes are much easier to see. Readings show as 120/80 mmHg in Hebrew too.",
-  "notesHe": "גרפי הבריאות (לחץ דם, משקל ועוד) מתמקדים עכשיו בערכים שלכם במקום להתחיל מ-0, כך ששינויים נראים הרבה יותר טוב. מדידות מוצגות כ-120/80 mmHg גם בעברית."
+  "sha256": "4aa94c17b760f995f3c11dc6aded87cf7b96d258ce36aab1fb2804a0c6e8f325",
+  "notes": "Small fixes: contacts show the phone number first (never cut off), the doctor-visit sheet no longer lists a medication twice, and the Add buttons on the Home screen line up with their headings.",
+  "notesHe": "תיקונים קטנים: באנשי קשר מספר הטלפון מופיע ראשון (ולא נחתך), דף ההכנה לביקור רופא כבר לא מציג תרופה פעמיים, וכפתורי 'הוסף' במסך הבית מיושרים לכותרות."
 }
